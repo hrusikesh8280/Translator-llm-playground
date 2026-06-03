@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Location Translator Playground</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#0d0d1a;color:#e2e8f0;min-height:100vh;display:flex;align-items:flex-start;justify-content:center;padding:32px 16px;}
+.wrap{width:100%;max-width:880px;}
+.page-title{text-align:center;font-size:1.5rem;font-weight:600;margin-bottom:4px;background:linear-gradient(90deg,#60a5fa,#a78bfa);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.page-sub{text-align:center;color:#475569;font-size:0.82rem;margin-bottom:28px;}
+.card{background:#161626;border:1px solid #252535;border-radius:14px;padding:22px;margin-bottom:16px;}
+label{display:block;font-size:0.72rem;color:#64748b;text-transform:uppercase;letter-spacing:0.07em;margin-bottom:8px;}
+
+/* language direction row */
+.lang-row{display:flex;align-items:center;gap:10px;margin-bottom:18px;}
+.lang-pill{flex:1;padding:9px 14px;border-radius:8px;border:1px solid #252535;background:#0d0d1a;color:#e2e8f0;font-size:0.88rem;font-weight:500;text-align:center;}
+.swap-btn{width:36px;height:36px;border-radius:50%;border:1px solid #252535;background:#0d0d1a;color:#94a3b8;font-size:1.1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all 0.2s;flex-shrink:0;}
+.swap-btn:hover{border-color:#60a5fa;color:#60a5fa;}
+
+/* provider tabs */
+.provider-row{display:flex;gap:8px;margin-bottom:18px;}
+.p-btn{flex:1;padding:9px;border-radius:8px;border:1.5px solid #252535;background:#0d0d1a;color:#64748b;font-size:0.85rem;font-weight:600;cursor:pointer;transition:all 0.2s;text-align:center;}
+.p-btn.active-claude{border-color:#f97316;color:#f97316;background:#1a0f06;}
+.p-btn.active-deepl{border-color:#06b6d4;color:#06b6d4;background:#041418;}
+.p-btn.active-compare{border-color:#a78bfa;color:#a78bfa;background:#100d1a;}
+
+textarea{width:100%;background:#0d0d1a;border:1px solid #252535;border-radius:8px;color:#e2e8f0;font-size:0.97rem;padding:12px;resize:vertical;min-height:100px;outline:none;transition:border 0.2s;font-family:inherit;line-height:1.6;}
+textarea:focus{border-color:#60a5fa;}
+
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px;}
+.pre-btn{background:#0d0d1a;border:1px solid #252535;border-radius:16px;color:#64748b;font-size:0.72rem;padding:4px 11px;cursor:pointer;transition:all 0.2s;}
+.pre-btn:hover{border-color:#60a5fa;color:#93c5fd;}
+
+.go-btn{width:100%;padding:12px;border:none;border-radius:8px;color:white;font-size:0.95rem;font-weight:600;cursor:pointer;margin-top:16px;transition:opacity 0.2s;background:linear-gradient(90deg,#3b82f6,#7c3aed);}
+.go-btn:disabled{opacity:0.45;cursor:not-allowed;}
+.error{color:#f87171;font-size:0.85rem;margin-top:10px;}
+
+/* results */
+.result-grid{display:grid;gap:12px;}
+.result-grid.two{grid-template-columns:1fr 1fr;}
+@media(max-width:580px){.result-grid.two{grid-template-columns:1fr;}}
+.r-card{background:#0d0d1a;border:1px solid #252535;border-radius:10px;padding:14px;}
+.r-label{font-size:0.7rem;font-weight:700;text-transform:uppercase;letter-spacing:0.09em;margin-bottom:10px;}
+.r-label.claude{color:#f97316;}
+.r-label.deepl{color:#06b6d4;}
+.r-text{font-size:1rem;line-height:1.8;min-height:52px;white-space:pre-wrap;}
+.r-text.rtl{direction:rtl;text-align:right;font-family:'Segoe UI',Tahoma,sans-serif;}
+.r-text.ltr{direction:ltr;text-align:left;}
+.r-text.placeholder{color:#2d2d45;font-size:0.88rem;}
+
+/* cost badge */
+.cost-row{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap;}
+.cost-pill{font-size:0.7rem;padding:3px 9px;border-radius:12px;font-weight:500;}
+.cost-pill.green{background:#052e16;color:#4ade80;border:1px solid #166534;}
+.cost-pill.blue{background:#0c1a2e;color:#60a5fa;border:1px solid #1d4ed8;}
+.cost-pill.gray{background:#1a1a2e;color:#94a3b8;border:1px solid #334155;}
+
+/* session totals */
+.totals{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-bottom:16px;}
+.t-card{background:#0d0d1a;border:1px solid #252535;border-radius:10px;padding:12px 14px;text-align:center;}
+.t-val{font-size:1.1rem;font-weight:600;margin-bottom:2px;}
+.t-lbl{font-size:0.68rem;color:#475569;text-transform:uppercase;letter-spacing:0.06em;}
+.t-val.orange{color:#f97316;}
+.t-val.cyan{color:#06b6d4;}
+.t-val.purple{color:#a78bfa;}
+
+.spinner{display:inline-block;width:13px;height:13px;border:2px solid #ffffff33;border-top-color:white;border-radius:50%;animation:spin 0.7s linear infinite;vertical-align:middle;margin-right:6px;}
+@keyframes spin{to{transform:rotate(360deg);}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <p class="page-title">Location Translator Playground</p>
+  <p class="page-sub">Claude vs DeepL · English ⇄ Arabic · Real-time cost tracking</p>
+
+  <!-- session totals -->
+  <div class="totals">
+    <div class="t-card"><div class="t-val orange" id="tot-claude">$0.00000000</div><div class="t-lbl">Claude session cost</div></div>
+    <div class="t-card"><div class="t-val cyan" id="tot-deepl">$0.00000000</div><div class="t-lbl">DeepL session cost</div></div>
+    <div class="t-card"><div class="t-val purple" id="tot-reqs">0</div><div class="t-lbl">Total requests</div></div>
+  </div>
+
+  <div class="card">
+    <!-- language direction -->
+    <label>Translation direction</label>
+    <div class="lang-row">
+      <div class="lang-pill" id="src-pill">English</div>
+      <button class="swap-btn" onclick="swapLangs()" title="Swap languages">⇄</button>
+      <div class="lang-pill" id="tgt-pill">Arabic</div>
+    </div>
+
+    <!-- provider -->
+    <label>Provider</label>
+    <div class="provider-row">
+      <div class="p-btn active-claude" id="pb-claude" onclick="setProvider('claude')">Claude (Anthropic)</div>
+      <div class="p-btn" id="pb-deepl" onclick="setProvider('deepl')">DeepL Pro</div>
+      <div class="p-btn" id="pb-compare" onclick="setProvider('compare')">Compare both</div>
+    </div>
+
+    <label>Input text</label>
+    <textarea id="inputText" placeholder="Paste location text here..."></textarea>
+    <div class="presets">
+      <span style="font-size:0.7rem;color:#334155;align-self:center;">Samples:</span>
+      <button class="pre-btn" onclick="sp('Hilton London Metropole, 225 Edgware Rd, London W2 1JU, United Kingdom')">Hilton London</button>
+      <button class="pre-btn" onclick="sp('Dubai International Airport, Terminal 3, Dubai, United Arab Emirates')">Dubai Airport</button>
+      <button class="pre-btn" onclick="sp('The Ritz Carlton, 150 Piccadilly, London W1J 9BR, United Kingdom')">Ritz Carlton</button>
+      <button class="pre-btn" onclick="sp('Four Seasons Hotel, Jumeirah Beach Road, Dubai, United Arab Emirates')">Four Seasons Dubai</button>
+      <button class="pre-btn" onclick="sp('John F. Kennedy International Airport, Queens, New York, NY 10001, United States')">JFK Airport</button>
+    </div>
+
+    <button class="go-btn" id="goBtn" onclick="runTranslate()">Translate</button>
+    <div id="errMsg" class="error" style="display:none;"></div>
+  </div>
+
+  <div class="card" id="resultCard" style="display:none;">
+    <label>Result</label>
+    <div class="result-grid" id="resultGrid"></div>
+  </div>
+</div>
+
+<script>
+let srcLang = 'English', tgtLang = 'Arabic';
+let provider = 'claude';
+let sessionCost = { claude: 0, deepl: 0, reqs: 0 };
+
+function sp(t){ document.getElementById('inputText').value = t; }
+
+function swapLangs(){
+  [srcLang, tgtLang] = [tgtLang, srcLang];
+  document.getElementById('src-pill').textContent = srcLang;
+  document.getElementById('tgt-pill').textContent = tgtLang;
+}
+
+function setProvider(p){
+  provider = p;
+  ['claude','deepl','compare'].forEach(x => {
+    const el = document.getElementById('pb-'+x);
+    el.className = 'p-btn' + (p === x ? ' active-'+x : '');
+  });
+  const btn = document.getElementById('goBtn');
+  btn.textContent = p === 'compare' ? 'Compare both providers' : 'Translate';
+}
+
+function isRTL(lang){ return lang === 'Arabic'; }
+
+function buildResultCard(provider, translated, data, elapsed){
+  const textClass = isRTL(tgtLang) ? 'rtl' : 'ltr';
+  const costHtml = buildCostPills(provider, data, elapsed);
+  return `
+    <div class="r-card">
+      <div class="r-label ${provider}">${provider === 'claude' ? 'Claude (Anthropic)' : 'DeepL Pro'}</div>
+      <div class="r-text ${textClass}">${translated}</div>
+      ${costHtml}
+    </div>`;
+}
+
+function buildCostPills(prov, data, elapsed){
+  const costStr = data.cost_usd.toFixed(8);
+  const chars = data.chars_billed;
+  let pills = `
+    <div class="cost-row">
+      <span class="cost-pill green">$${costStr} this request</span>
+      <span class="cost-pill blue">${chars} chars billed</span>
+      <span class="cost-pill gray">${elapsed}s</span>
+      <span class="cost-pill gray">${data.cost_per_1m}</span>`;
+  if(data.input_tokens){
+    pills += `<span class="cost-pill gray">${data.input_tokens} in / ${data.output_tokens} out tokens</span>`;
+  }
+  pills += `</div>`;
+  return pills;
+}
+
+function updateTotals(){
+  document.getElementById('tot-claude').textContent = '$' + sessionCost.claude.toFixed(8);
+  document.getElementById('tot-deepl').textContent = '$' + sessionCost.deepl.toFixed(8);
+  document.getElementById('tot-reqs').textContent = sessionCost.reqs;
+}
+
+async function callAPI(text, prov){
+  const res = await fetch('/translate', {
+    method: 'POST',
+    headers: {'Content-Type':'application/json'},
+    body: JSON.stringify({ text, src_lang: srcLang, tgt_lang: tgtLang, provider: prov })
+  });
+  if(!res.ok){
+    const e = await res.json().catch(()=>({}));
+    throw new Error(e.detail || `Error ${res.status}`);
+  }
+  return res.json();
+}
+
+async function runTranslate(){
+  const text = document.getElementById('inputText').value.trim();
+  if(!text) return;
+
+  const btn = document.getElementById('goBtn');
+  const errDiv = document.getElementById('errMsg');
+  const grid = document.getElementById('resultGrid');
+  const card = document.getElementById('resultCard');
+
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spinner"></span>' + (provider === 'compare' ? 'Comparing...' : 'Translating...');
+  errDiv.style.display = 'none';
+  card.style.display = 'block';
+  grid.className = 'result-grid' + (provider === 'compare' ? ' two' : '');
+  grid.innerHTML = provider === 'compare'
+    ? `<div class="r-card"><div class="r-label claude">Claude</div><div class="r-text placeholder">Translating...</div></div>
+       <div class="r-card"><div class="r-label deepl">DeepL</div><div class="r-text placeholder">Translating...</div></div>`
+    : `<div class="r-card"><div class="r-label ${provider}">${provider==='claude'?'Claude':'DeepL'}</div><div class="r-text placeholder">Translating...</div></div>`;
+
+  try {
+    if(provider === 'compare'){
+      const t0 = Date.now();
+      const [cr, dr] = await Promise.allSettled([
+        callAPI(text, 'claude'),
+        callAPI(text, 'deepl')
+      ]);
+      const elapsed = ((Date.now()-t0)/1000).toFixed(2);
+      let html = '';
+      if(cr.status === 'fulfilled'){
+        sessionCost.claude += cr.value.cost_usd;
+        sessionCost.reqs++;
+        html += buildResultCard('claude', cr.value.translated, cr.value, elapsed);
+      } else {
+        html += `<div class="r-card"><div class="r-label claude">Claude</div><div class="r-text placeholder">Error: ${cr.reason.message}</div></div>`;
+      }
+      if(dr.status === 'fulfilled'){
+        sessionCost.deepl += dr.value.cost_usd;
+        sessionCost.reqs++;
+        html += buildResultCard('deepl', dr.value.translated, dr.value, elapsed);
+      } else {
+        html += `<div class="r-card"><div class="r-label deepl">DeepL</div><div class="r-text placeholder">Error: ${dr.reason.message}</div></div>`;
+      }
+      grid.innerHTML = html;
+    } else {
+      const t0 = Date.now();
+      const data = await callAPI(text, provider);
+      const elapsed = ((Date.now()-t0)/1000).toFixed(2);
+      sessionCost[provider] += data.cost_usd;
+      sessionCost.reqs++;
+      grid.innerHTML = buildResultCard(provider, data.translated, data, elapsed);
+    }
+    updateTotals();
+  } catch(err){
+    errDiv.style.display = 'block';
+    errDiv.textContent = 'Error: ' + err.message;
+    card.style.display = 'none';
+  } finally {
+    btn.disabled = false;
+    btn.textContent = provider === 'compare' ? 'Compare both providers' : 'Translate';
+  }
+}
+
+document.getElementById('inputText').addEventListener('keydown', e => {
+  if(e.key === 'Enter' && e.metaKey) runTranslate();
+});
+</script>
+</body>
+</html>
