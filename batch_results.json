@@ -1,0 +1,3813 @@
+{
+  "meta": {
+    "total": 200,
+    "elapsed_s": 2362.1,
+    "ok_claude": 200,
+    "ok_deepl": 200,
+    "fail_claude": 0,
+    "fail_deepl": 0,
+    "generated": "2026-06-06T13:00:52"
+  },
+  "records": [
+    {
+      "index": 0,
+      "placeId": "Drv_1772781176719_ck4t0003",
+      "type": "hotel",
+      "lat": 15.268229,
+      "lng": 73.961502,
+      "placenameEN": "Hotel Go Goa,Madgaon,India",
+      "addressEN": "B.H, Dessai Road, Calconda, Sanscar Society, Madgaon, Goa 403601, India",
+      "claude": {
+        "placenameAR": "هوتل قو قوا، مادقاون، الهند",
+        "addressAR": "بي.إتش، طريق ديسّاي، كالكوندا، سانسكار سوسايتي، مادقاون، قوا 403601، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق جو غوا، مادغاون، الهند",
+        "addressAR": "B.H، طريق ديساي، كالكوندا، جمعية سانسكار، مادغاون، غوا 403601، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 1,
+      "placeId": "Drv_1772708050505_uifh0012",
+      "type": "hotel",
+      "lat": 21.080879,
+      "lng": 105.673524,
+      "placenameEN": "Mêêê - Trà Shan Tuyết Cổ Thụ,Hà Nội,Vietnam",
+      "addressEN": "89 Tây Sơn, TT. Phùng, Đan Phượng, Hà Nội 100000, Vietnam",
+      "claude": {
+        "placenameAR": "ميه - ترا شان توييت كو ثو، هانوي، فيتنام",
+        "addressAR": "89 تاي سون، تي تي. فونج، دان فويرج، هانوي 100000، فيتنام",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مِـيـيـيـي - شاي شان تويت كو ثو، هانوي، فيتنام",
+        "addressAR": "89 تاي سون، تاي تاون فونغ، دان فونغ، هانوي 100000، فيتنام",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 2,
+      "placeId": "Drv_1768206701389",
+      "type": "hotel",
+      "lat": 22.602733,
+      "lng": 88.423113,
+      "placenameEN": "Hotel O SAMOTEL,Kolkata,India",
+      "addressEN": "95 AC, Anurupa Pally Rd, behind Bandhan Banquets, Rabindrapally, Kestopur, Kolkata, West Bengal 700101, India",
+      "claude": {
+        "placenameAR": "فندق أو ساموتيل، كولكاتا، الهند",
+        "addressAR": "95 AC، شارع أنوروبا باللي، خلف بانधان بانكويتس، رابيندرابالي، كيستوبور، كولكاتا، ويست بنغال 700101، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق أو ساموتيل، كولكاتا، الهند",
+        "addressAR": "95 AC، شارع أنوروبا بالي، خلف قاعات حفلات باندان، رابيندرابالي، كيستوبور، كولكاتا، ولاية البنغال الغربية 700101، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 3,
+      "placeId": "Drv_1774689641628_c99n0035",
+      "type": "hotel",
+      "lat": 50.902284,
+      "lng": -1.418494,
+      "placenameEN": "Horizon Cruise Terminal,England,United Kingdom",
+      "addressEN": "HORIZON, CRUISE TERMINAL, Berth, 102 W Bay Rd, Southampton SO15 1AW, UK",
+      "claude": {
+        "placenameAR": "محطة هوريزون كروز، إنجلترا، المملكة المتحدة",
+        "addressAR": "هوريزون، كروز تيرمينال، بيرث، 102 دبليو باي رود، ساوثهامبتون SO15 1AW، المملكة المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة هوريزون للرحلات البحرية، إنجلترا، المملكة المتحدة",
+        "addressAR": "هوريزون، محطة الرحلات البحرية، الرصيف 102، 102 W Bay Rd، ساوثهامبتون SO15 1AW، المملكة المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 4,
+      "placeId": "Drv_1773825809378_vt300004",
+      "type": "hotel",
+      "lat": 44.180894,
+      "lng": -73.248848,
+      "placenameEN": "Ferrisburgh-Vergennes, Ferrisburgh, United States",
+      "addressEN": "49 Park Ln, Ferrisburgh, VT 05456, USA",
+      "claude": {
+        "placenameAR": "فيريسبيرج-فيرجينيس، فيريسبيرج، الولايات المتحدة",
+        "addressAR": "49 بارك ممر، فيريسبيرج، في تي 05456، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فيريسبرغ-فيرجينز، فيريسبورغ، الولايات المتحدة",
+        "addressAR": "49 بارك لين، فيريسبورغ، فيرمونت 05456، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 5,
+      "placeId": "Drv_1779796082633_pmz40044",
+      "type": "hotel",
+      "lat": 22.588803,
+      "lng": 88.390955,
+      "placenameEN": "Kolkata Armed Police, 5th Battalion, Kolkata, India",
+      "addressEN": "7/M, Bagmari Rd, Ultadanga, Kolkata, West Bengal 700054, India",
+      "claude": {
+        "placenameAR": "كولكاتا آرمد بوليس، 5th بطالیون، كولكاتا، الهند",
+        "addressAR": "7/M، طريق باغماري، التادانغا، كولكاتا، ويست بنغال 700054، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "الشرطة المسلحة في كولكاتا، الكتيبة الخامسة، كولكاتا، الهند",
+        "addressAR": "7/M، طريق باغماري، أولتادانغا، كولكاتا، ولاية البنغال الغربية 700054، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 6,
+      "placeId": "Drv_1768649749680",
+      "type": "hotel",
+      "lat": 21.08868,
+      "lng": 86.519851,
+      "placenameEN": "Mishra Guest House,Charampa,India",
+      "addressEN": "abobe indian overseas bank, 3GQ9+FWH, Charampa, Odisha 756101, India",
+      "claude": {
+        "placenameAR": "ميشرا جيست هاوس، تشارامبا، الهند",
+        "addressAR": "أبوف إنديان أوفرسيز بانك، 3GQ9+FWH، تشارامبا، أوديشا 756101، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "بيت ضيافة ميشرا، شارامبا، الهند",
+        "addressAR": "بنك أبوبي إنديان أوفرسيز، 3GQ9+FWH، شارامبا، أوديشا 756101، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 7,
+      "placeId": "Drv_1772700993304_m03k0069",
+      "type": "hotel",
+      "lat": -9.236127,
+      "lng": -35.344718,
+      "placenameEN": "Bangalôs Milagres de Minas,Alagoas,Brazil",
+      "addressEN": "Bom Jesus s/n, São Miguel dos Milagres - AL, 57940-000, Brazil",
+      "claude": {
+        "placenameAR": "بانجالوس ميلاجريس دي مينياس، ألاجواس، البرازيل",
+        "addressAR": "بوم جيسوس s/n، سان ميجويل دوس ميلاجريس - AL، 57940-000، البرازيل",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "بانغالوس ميلاجريس دي ميناس، ألاغواس، البرازيل",
+        "addressAR": "بوم جيسوس، بدون رقم، ساو ميغيل دوس ميلاجريس - ألاميرا، 57940-000، البرازيل",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 8,
+      "placeId": "Drv_1775476135043_h7420001",
+      "type": "hotel",
+      "lat": 22.501686,
+      "lng": 88.361308,
+      "placenameEN": "Pantaloons (South City Mall, Kolkata), Located, India",
+      "addressEN": "Shop No 375, South City Mall, Prince Anwar Shah Rd, South City Complex, Jadavpur, Located, Kolkata, West Bengal 700068, India",
+      "claude": {
+        "placenameAR": "بانتالونز (ساوث سيتي مول، كولكاتا)، لوكيتيد، الهند",
+        "addressAR": "محل رقم 375، ساوث سيتي مول، طريق برنس انوار شاه، ساوث سيتي كومبليكس، جادافبور، لوكيتيد، كولكاتا، ويست بنغال 700068، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "بانتالونز (ساوث سيتي مول، كولكاتا)، الهند",
+        "addressAR": "المحل رقم 375، ساوث سيتي مول، شارع الأمير أنور شاه، مجمع ساوث سيتي، جادافبور، كولكاتا، ولاية البنغال الغربية 700068، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 9,
+      "placeId": "Drv_1779191395632_mlqu0038",
+      "type": "hotel",
+      "lat": 24.215913,
+      "lng": 88.725339,
+      "placenameEN": "chakmathura mosjid(purbo para), Udaynagar Diar, India",
+      "addressEN": "Udaynagar Diar, West Bengal 742306, India",
+      "claude": {
+        "placenameAR": "تشاكماتهورا مسجد (پوربو پارا)، أودايناغار ديار، الهند",
+        "addressAR": "أودايناغار ديار، ويست بنغال 742306، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مسجد تشاكماثورا (بوربو بارا)، أودايناغار ديار، الهند",
+        "addressAR": "أودايناغار ديار، ولاية البنغال الغربية 742306، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 10,
+      "placeId": "Drv_1779189659178_l6fl0031",
+      "type": "hotel",
+      "lat": 25.844806,
+      "lng": 85.293809,
+      "placenameEN": "Ratanpura bihari, rahsa road, Ratanpura, India",
+      "addressEN": "NH 22, Ratanpura, Bhagwanpur, Bihar 844114, India",
+      "claude": {
+        "placenameAR": "راتانبورا بيهاري، راهسا طريق، راتانبورا، الهند",
+        "addressAR": "NH 22، راتانبورا، بهاغوانبور، بيهار 844114، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "راتانبورا بيهاري، طريق رحسا، راتانبورا، الهند",
+        "addressAR": "طريق NH 22، راتانبورا، باغوانبور، بيهار 844114، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 11,
+      "placeId": "Drv_1776949372550_mmku0004",
+      "type": "hotel",
+      "lat": 32.803493,
+      "lng": 74.896265,
+      "placenameEN": "Indian Institute of Technology, Jammu,Jagti",
+      "addressEN": "NH-44 , PO Nagrota, Jagti, Ban, 181221",
+      "claude": {
+        "placenameAR": "معهد الهند للتكنولوجيا، جامو، جاغتي",
+        "addressAR": "طريق سريع 44، صندوق بريد ناغروتا، جاغتي، بان، 181221",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "المعهد الهندي للتكنولوجيا، جامو، جاغتي",
+        "addressAR": "NH-44، ب.و. ناغروتا، جاغتي، بان، 181221",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 12,
+      "placeId": "Drv_1768657013585",
+      "type": "hotel",
+      "lat": 8.26465,
+      "lng": 99.050929,
+      "placenameEN": "Massage center thailand,Tambon Khao Phanom,Thailand",
+      "addressEN": "169 Tambon Khao Phanom, Amphoe Khao Phanom, Chang Wat Krabi 81140, Thailand",
+      "claude": {
+        "placenameAR": "مركز تدليك تايلاند، تمبون خاو فانوم، تايلاند",
+        "addressAR": "169 تمبون خاو فانوم، أمفو خاو فانوم، تشانج وات كرابي 81140، تايلاند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مركز تدليك في تايلاند، تامبون كاو فانوم، تايلاند",
+        "addressAR": "169 تامبون خاو فانوم، أمفو خاو فانوم، مقاطعة كرابي 81140، تايلاند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 13,
+      "placeId": "Drv_1772700558247_e8cf0038",
+      "type": "hotel",
+      "lat": 31.096032,
+      "lng": 77.217616,
+      "placenameEN": "Shimla Hotels,Shimla,India",
+      "addressEN": "PO Munda Ghat, Via Kanda Ghat, Kufri Chail Road, Shilon Bagh, Shimla, Shimla, Himachal Pradesh 171012, India",
+      "claude": {
+        "placenameAR": "فنادق شيملا، شيملا، الهند",
+        "addressAR": "صندوق بريد موندا غات، عبر كاندا غات، طريق كوفري تشايل، شيلون باغ، شيملا، شيملا، هيماتشال براديش 171012، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فنادق شيملا، شيملا، الهند",
+        "addressAR": "بريد موندا غات، عبر كاندا غات، طريق كوفري تشايل، شيلون باغ، شيملا، ولاية هيماشال براديش 171012، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 14,
+      "placeId": "Drv_1771580146036_phst0001",
+      "type": "hotel",
+      "lat": 20.287917,
+      "lng": 85.781217,
+      "placenameEN": "Kalinga Studio Chhak,Bhubaneswar,India",
+      "addressEN": "Bharatpur, Bhubaneswar, Odisha 751029, India",
+      "claude": {
+        "placenameAR": "كالينجا ستوديو تشاك، بوبنيسوار، الهند",
+        "addressAR": "بهاراتبور، بوبنيسوار، أوديشا 751029، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "استوديو كالينغا تشاك، بوبانسوار، الهند",
+        "addressAR": "بهاراتبور، بوبانسوار، أوديشا 751029، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 15,
+      "placeId": "Drv_1779175896919_5fki0015",
+      "type": "hotel",
+      "lat": 26.446365,
+      "lng": 87.137774,
+      "placenameEN": "Dewanganj Rural Municipality Office, Dewanganj, Nepal",
+      "addressEN": "Dewanganj, Nepal",
+      "claude": {
+        "placenameAR": "مكتب بلدية ديوانجانج الريفية، ديوانجانج، نيبال",
+        "addressAR": "ديوانجانج، نيبال",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مكتب بلدية ديوانغانج الريفية، ديوانغانج، نيبال",
+        "addressAR": "ديوانغانج، نيبال",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 16,
+      "placeId": "Drv_1772709790652_umys0011",
+      "type": "hotel",
+      "lat": -7.289975,
+      "lng": 112.76874,
+      "placenameEN": "Hotel Gunawangsa Manyar,Jawa Timur,Indonesia",
+      "addressEN": "Jl. Menur Pumpungan No.62, Menur Pumpungan, Kec. Sukolilo, Surabaya, Jawa Timur 60118, Indonesia",
+      "claude": {
+        "placenameAR": "هوتل جوناوانجسا مانيار، جاوا تيمور، إندونيسيا",
+        "addressAR": "جل. منور بومبونجان رقم 62، منور بومبونجان، كيك. سوكوليلو، سورابايا، جاوا تيمور 60118، إندونيسيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق غوناوانغسا مانيار، جاوة الشرقية، إندونيسيا",
+        "addressAR": "شارع مينور بومبونغان رقم 62، مينور بومبونغان، منطقة سوكوليلو، سورابايا، جاوة الشرقية 60118، إندونيسيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 17,
+      "placeId": "Drv_1772708052866_836t0014",
+      "type": "hotel",
+      "lat": 11.098425,
+      "lng": 77.348324,
+      "placenameEN": "TIRUPUR OLD BUS STAND,Tiruppur,India",
+      "addressEN": "Kamaraj Rd, Puspa Nagar, Tiruppur, Tamil Nadu 641604, India",
+      "claude": {
+        "placenameAR": "تيروبور أولد باص ستاند، تيروبور، الهند",
+        "addressAR": "كمراج رود، بوسبا ناجار، تيروبور، تاميل نادو 641604، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة الحافلات القديمة في تيروبور، تيروبور، الهند",
+        "addressAR": "شارع كاماراج، بوسبا ناغار، تيروبور، تاميل نادو 641604، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 18,
+      "placeId": "Drv_1772881050404_uv7x0005",
+      "type": "hotel",
+      "lat": 42.814998,
+      "lng": -70.878473,
+      "placenameEN": "Park Lunch, Newburyport, United States",
+      "addressEN": "181 Merrimac St, Newburyport, MA 01950, USA",
+      "claude": {
+        "placenameAR": "بارك لانش، نيوبيريبورت، الولايات المتحدة",
+        "addressAR": "181 ميريماك شارع، نيوبيريبورت، ماساتشوستس 01950، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "بارك لانش، نيوبريبورت، الولايات المتحدة",
+        "addressAR": "181 شارع ميريماك، نيوبريبورت، ماساتشوستس 01950، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 19,
+      "placeId": "Drv_1771918046189_8wp20004",
+      "type": "hotel",
+      "lat": 25.283373,
+      "lng": 82.985714,
+      "placenameEN": "Guru Kripa Enterprise,Varanasi,India",
+      "addressEN": "Near Sunderpur Sabji Mandi, Sundarpur, Nagwa, Varanasi, Uttar Pradesh 221005, India",
+      "claude": {
+        "placenameAR": "غورو كريبا إنتربرايز، فاراناسي، الهند",
+        "addressAR": "بالقرب من سوندربور صبجي ماندي، سوندربور، ناغوا، فاراناسي، أوتار براديش 221005، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "شركة غورو كريبا، فاراناسي، الهند",
+        "addressAR": "بالقرب من سوق الخضار في سوندربور، سوندربور، ناغوا، فاراناسي، ولاية أوتار براديش 221005، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 20,
+      "placeId": "Drv_1772803714093_0cgi0006",
+      "type": "hotel",
+      "lat": 30.42301,
+      "lng": -91.132409,
+      "placenameEN": "Gordon McKernan Injury Attorneys, Baton Rouge, United States",
+      "addressEN": "5656 Hilton Ave, Baton Rouge, LA 70808, USA",
+      "claude": {
+        "placenameAR": "محامو جوردون ماكيرنان للإصابات الشخصية، باتون روج، الولايات المتحدة",
+        "addressAR": "5656 جادة هيلتون، باتون روج، لويزيانا 70808، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مكتب غوردون ماكيرنان للمحاماة المتخصص في قضايا الإصابات، باتون روج، الولايات المتحدة",
+        "addressAR": "5656 شارع هيلتون، باتون روج، لويزيانا 70808، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 21,
+      "placeId": "Drv_1774610249897_byox0015",
+      "type": "hotel",
+      "lat": 22.849137,
+      "lng": 88.602417,
+      "placenameEN": "IIT KGP,Hijli,India",
+      "addressEN": "Hijli, West Bengal 743222, India",
+      "claude": {
+        "placenameAR": "آئی آئی ٹی کے جی پی، ہجلی، الهند",
+        "addressAR": "ہجلی، بنگال الغربية 743222، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "معهد الهند للتكنولوجيا في كولكاتا، هيجلي، الهند",
+        "addressAR": "هيجلي، ولاية البنغال الغربية 743222، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 22,
+      "placeId": "Drv_1778243762511_108f0004",
+      "type": "hotel",
+      "lat": 22.309465,
+      "lng": 39.104697,
+      "placenameEN": "King Abdullah University of Science and Technology (KAUST), King Abdullah University Of Science And Technology, Saudi Arabia",
+      "addressEN": "King Abdullah University Of Science And Technology 23955, Saudi Arabia",
+      "claude": {
+        "placenameAR": "جامعة الملك عبدالله للعلوم والتقنية (كاوست)، جامعة الملك عبدالله للعلوم والتقنية، المملكة العربية السعودية",
+        "addressAR": "جامعة الملك عبدالله للعلوم والتقنية 23955، المملكة العربية السعودية",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "جامعة الملك عبد الله للعلوم والتكنولوجيا (KAUST)، المملكة العربية السعودية",
+        "addressAR": "جامعة الملك عبد الله للعلوم والتكنولوجيا 23955، المملكة العربية السعودية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 23,
+      "placeId": "Drv_1776064258350_1oix0022",
+      "type": "hotel",
+      "lat": 26.78117,
+      "lng": 80.942008,
+      "placenameEN": "Goel Sweet House,Lucknow,India",
+      "addressEN": "Shop NO-12, Ram Bharose Market, Raibareli Rd, Nilmatha Bazar, Telibagh, Lucknow, Uttar Pradesh 226002, India",
+      "claude": {
+        "placenameAR": "جويل سويت هاوس، لكناو، الهند",
+        "addressAR": "متجر رقم 12، سوق رام بهاروز، طريق رايباريلي، بازار نيلماثا، تيليباغ، لكناو، أوتار براديش 226002، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "Goel Sweet House، لكناو، الهند",
+        "addressAR": "المحل رقم 12، سوق رام بهاروس، طريق رايباريلي، نيلماثا بازار، تيليباغ، لكناو، أوتار براديش 226002، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 24,
+      "placeId": "Drv_1772700556574_4xwp0036",
+      "type": "hotel",
+      "lat": 23.64023,
+      "lng": 86.088057,
+      "placenameEN": "Bokaro steel city railway station road,Bokaro Steel City,India",
+      "addressEN": "Station Rd, Railway Colony, Bokaro Steel City, Jharkhand 827010, India",
+      "claude": {
+        "placenameAR": "محطة بوكارو ستيل سيتي للسكك الحديدية طريق، بوكارو ستيل سيتي، الهند",
+        "addressAR": "شارع ستيشن، مستعمرة السكك الحديدية، بوكارو ستيل سيتي، جهاركاند 827010، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "طريق محطة سكة حديد مدينة بوكارو للصلب، مدينة بوكارو للصلب، الهند",
+        "addressAR": "شارع ستيشن، مستوطنة السكك الحديدية، مدينة بوكارو للصلب، جاركاند 827010، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 25,
+      "placeId": "Drv_1777711927078_q8bl0001",
+      "type": "hotel",
+      "lat": 20.443333,
+      "lng": 85.915802,
+      "placenameEN": "Kolkata fast food centre, Cuttack, India",
+      "addressEN": "Nuapada, Cuttack, Odisha 753004, India",
+      "claude": {
+        "placenameAR": "مركز كولكاتا فاست فود، كاتاك، الهند",
+        "addressAR": "نواباده، كاتاك، أوديشا 753004، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مركز الوجبات السريعة في كولكاتا، كوتاك، الهند",
+        "addressAR": "نوابادا، كوتاك، أوديشا 753004، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 26,
+      "placeId": "ext_1767869427998",
+      "type": "hotel",
+      "lat": 22.541608,
+      "lng": 88.389582,
+      "placenameEN": "Super Townhouse Oak Hotel Lake View Royal Near Science City,Kolkata,India",
+      "addressEN": "11J, Topsia Rd, Mirania Gardens, East Topsia, Tangra, Kolkata, West Bengal 700046, India",
+      "claude": {
+        "placenameAR": "سوپر ٹاؤن ہاؤس أوك هوتل لیك ویو رویال نیئر سائنس سیٹی، کولکاتا، الهند",
+        "addressAR": "11J، توپسيا رود، ميرانيا جاردنز، إيست توپسيا، تانجرا، کولکاتا، ويست بنجال 700046، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق سوبر تاونهاوس أوك ليك فيو رويال بالقرب من مدينة العلوم، كولكاتا، الهند",
+        "addressAR": "11J، طريق توبسيا، ميرانيا جاردنز، إيست توبسيا، تانغرا، كولكاتا، ولاية البنغال الغربية 700046، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 27,
+      "placeId": "Drv_1772803698355_suiz0003",
+      "type": "hotel",
+      "lat": 35.22573,
+      "lng": -80.896142,
+      "placenameEN": "Hyatt Gun Shop, Charlotte, United States",
+      "addressEN": "3332 Wilkinson Blvd, Charlotte, NC 28208, USA",
+      "claude": {
+        "placenameAR": "هايات جن شوب، شارلوت، الولايات المتحدة",
+        "addressAR": "3332 ويلكينسون بلفد، شارلوت، NC 28208، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "متجر «هايات» للأسلحة، شارلوت، الولايات المتحدة",
+        "addressAR": "3332 ويلكينسون بوليفارد، شارلوت، نورث كارولاينا 28208، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 28,
+      "placeId": "Drv_1772697885114_88po0003",
+      "type": "hotel",
+      "lat": 28.174148,
+      "lng": 77.599229,
+      "placenameEN": "Noida International Airport,Kishorpur,India",
+      "addressEN": "Kishorpur, Uttar Pradesh 203155, India",
+      "claude": {
+        "placenameAR": "مطار نويدا الدولي، كيشوربور، الهند",
+        "addressAR": "كيشوربور، أوتار براديش 203155، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار نويدا الدولي، كيشوربور، الهند",
+        "addressAR": "كيشوربور، أوتار براديش 203155، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 29,
+      "placeId": "Drv_1777639859760_ak5e0009",
+      "type": "hotel",
+      "lat": 23.815762,
+      "lng": 86.886819,
+      "placenameEN": "Kolkata Nemat Biryani, Rupnarayanpur, India",
+      "addressEN": "Dabar More, Durga Mandir Rd, Rupnarayanpur, West Bengal 713386, India",
+      "claude": {
+        "placenameAR": "كولكاتا نيمات بيريانى، روپناريانپور، الهند",
+        "addressAR": "دابار مور، درجا مندير رود، روپناريانپور، ويست بنجال 713386، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "كولكاتا نيمات برياني، روبنارايانبور، الهند",
+        "addressAR": "دابار مور، طريق دورغا ماندير، روبنارايانبور، ولاية البنغال الغربية 713386، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 30,
+      "placeId": "Drv_1775801438916_cyh20013",
+      "type": "hotel",
+      "lat": 50.884847,
+      "lng": 4.445863,
+      "placenameEN": "Aparthotel Adagio Access Brussels Airport,Machelen,Belgium",
+      "addressEN": "Berkenlaan 6B, 1831 Machelen, Belgium",
+      "claude": {
+        "placenameAR": "أبارتوتيل أداجيو أكسيس بروكسلز إيربورت، ماشيلين، بلجيكا",
+        "addressAR": "بيركينلان 6B، 1831 ماشيلين، بلجيكا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق شقق أدجيو أكسيس بروكسل إيربورت، ماشيلين، بلجيكا",
+        "addressAR": "6B بيركينلان، 1831 ماشيلين، بلجيكا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 31,
+      "placeId": "Drv_1768649828106",
+      "type": "hotel",
+      "lat": 21.341245,
+      "lng": 86.760923,
+      "placenameEN": "Sathi,Bahanaga,India",
+      "addressEN": "Bahanaga, Odisha 756042, India",
+      "claude": {
+        "placenameAR": "ساثي، بهاناغا، الهند",
+        "addressAR": "بهاناغا، أوديشا 756042، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "ساتي، باهاناغا، الهند",
+        "addressAR": "باهاناغا، أوديشا 756042، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 32,
+      "placeId": "Drv_1777551213545_c8av0008",
+      "type": "hotel",
+      "lat": 25.313962,
+      "lng": 83.016604,
+      "placenameEN": "Ram Ghat, Varanasi, India",
+      "addressEN": "Gola Gali, Ram Ghat, Ghasi Tola, Varanasi, Domari, Uttar Pradesh 221001, India",
+      "claude": {
+        "placenameAR": "رام غات، فاراناسي، الهند",
+        "addressAR": "غولا غالي، رام غات، غاسي تولا، فاراناسي، دوماري، أوتار براديش 221001، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "رام غات، فاراناسي، الهند",
+        "addressAR": "غولا غالي، رام غات، غاسي تولا، فاراناسي، دوماري، أوتار براديش 221001، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 33,
+      "placeId": "Drv_1776838985148_el9a0006",
+      "type": "hotel",
+      "lat": -22.044445,
+      "lng": -60.620277,
+      "placenameEN": "Dr. Luis María Argaña Airport, Mariscal Estigarribia, Paraguay",
+      "addressEN": "Mariscal Estigarribia 160205, Paraguay",
+      "claude": {
+        "placenameAR": "مطار دكتور لويس ماريا أرجانيا، ماريسكال إستيغاريبيا، باراغواي",
+        "addressAR": "ماريسكال إستيغاريبيا 160205، باراغواي",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار الدكتور لويس ماريا أرغانيا، ماريسكال إستيغاريبيا، باراغواي",
+        "addressAR": "ماريسكال إستيغاريبيا 160205، باراغواي",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 34,
+      "placeId": "Drv_1772700990564_6rs60068",
+      "type": "hotel",
+      "lat": 12.986294,
+      "lng": 80.19437,
+      "placenameEN": "Nanganallur Anjaneyar Temple,Chennai,India",
+      "addressEN": "anjaneyar temple, 2nd Main Rd, Ram Nagar, Nanganallur, Chennai, Tamil Nadu 600061, India",
+      "claude": {
+        "placenameAR": "معبد نانجانالور أنجانيار، تشينّاي، الهند",
+        "addressAR": "معبد أنجانيار، طريق 2nd Main، رام ناجار، نانجانالور، تشينّاي، تاميل نادو 600061، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "معبد نانغانالور أنجانيار، تشيناي، الهند",
+        "addressAR": "معبد أنجانيار، الطريق الرئيسي الثاني، رام ناغار، نانغانالور، تشيناي، تاميل نادو 600061، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 35,
+      "placeId": "Drv_1774689643344_sskp0036",
+      "type": "hotel",
+      "lat": 19.020913,
+      "lng": 73.028717,
+      "placenameEN": "Dr. Jyoti Bajpai - Best Oncologist in Navi Mumbai | Apollo Hospitals Navi Mumbai,Navi Mumbai,India",
+      "addressEN": "Parsik Hill Rd, off Uran Road, Sector 23, CBD Belapur, Navi Mumbai, Maharashtra 400614, India",
+      "claude": {
+        "placenameAR": "دكتور جيوتي باجباي - أفضل طبيب أورام في نافي مومباي | مستشفيات أبولو نافي مومباي، نافي مومباي، الهند",
+        "addressAR": "طريق بارسيك هيل، بجانب طريق أوران، القطاع 23، سي بي دي بيلابور، نافي مومباي، ماهاراشترا 400614، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "الدكتورة جيوتي باجباي - أفضل أخصائية أورام في نافي مومباي | مستشفيات أبولو نافي مومباي، نافي مومباي، الهند",
+        "addressAR": "شارع بارسيك هيل، قبالة شارع أوران، القطاع 23، منطقة الأعمال المركزية في بيلابور، نافي مومباي، ماهاراشترا 400614، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 36,
+      "placeId": "Drv_1772715504270_rb170002",
+      "type": "hotel",
+      "lat": 22.625766,
+      "lng": 75.792718,
+      "placenameEN": "Indian Institute of Management, Indore (IIM–Indore),Indore,India",
+      "addressEN": "Prabandh Shikhar, Rau - Pithampur Rd, Indore, Madhya Pradesh 453556, India",
+      "claude": {
+        "placenameAR": "معهد الإدارة الهندي، إندور (آي آي إم–إندور)، إندور، الهند",
+        "addressAR": "برابانده شيخر، طريق راو - بيثامبور، إندور، ماديا براديش 453556، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "المعهد الهندي للإدارة، إندور (IIM–Indore)، إندور، الهند",
+        "addressAR": "براباند شيكار، طريق راو - بيثامبور، إندور، ماديا براديش 453556، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 37,
+      "placeId": "Drv_1772803552330_jfai0007",
+      "type": "hotel",
+      "lat": 40.912706,
+      "lng": -73.783876,
+      "placenameEN": "New Rochelle Transit Center Parking Garage, New Rochelle, United States",
+      "addressEN": "1 Station Plaza N, New Rochelle, NY 10801, USA",
+      "claude": {
+        "placenameAR": "مركز نيو روشيل للنقل موقف السيارات متعدد الطوابق، نيو روشيل، الولايات المتحدة",
+        "addressAR": "1 Station Plaza N، نيو روشيل، NY 10801، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "موقف سيارات مركز النقل في نيو روشيل، نيو روشيل، الولايات المتحدة",
+        "addressAR": "1 ستيشن بلازا نورث، نيو روشيل، نيويورك 10801، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 38,
+      "placeId": "Drv_1772697904340_b3x60015",
+      "type": "hotel",
+      "lat": 13.629975,
+      "lng": 79.426653,
+      "placenameEN": "Tirupati Bus Stand,Tirupati,India",
+      "addressEN": "Tata Nagar, Tirupati, Andhra Pradesh 517501, India",
+      "claude": {
+        "placenameAR": "محطة تيروباتي للحافلات، تيروباتي، الهند",
+        "addressAR": "تاتا ناجار، تيروباتي، أندرا براديش 517501، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة حافلات تيروباتي، تيروباتي، الهند",
+        "addressAR": "تاتا ناغار، تيروباتي، ولاية أندرا براديش 517501، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 39,
+      "placeId": "Drv_1772803565846_8cus0010",
+      "type": "hotel",
+      "lat": -1.249601,
+      "lng": 36.848573,
+      "placenameEN": "Banking Fraud Investigation Unit, Nairobi, Kenya",
+      "addressEN": "Mazingira House, Kiambu Rd, Nairobi, Kenya",
+      "claude": {
+        "placenameAR": "وحدة التحقيق في الاحتيال المصرفي، نيروبي، كينيا",
+        "addressAR": "بيت مازينجيرا، طريق كيامبو، نيروبي، كينيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "وحدة التحقيق في جرائم الاحتيال المصرفي، نيروبي، كينيا",
+        "addressAR": "منزل مازينجيرا، طريق كيامبو، نيروبي، كينيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 40,
+      "placeId": "Drv_1770203790881_wlm45x7",
+      "type": "hotel",
+      "lat": 27.483194,
+      "lng": 83.464332,
+      "placenameEN": "Hotel Lumbini International,Bhairahawa,NP",
+      "addressEN": "Sunauli, Belahiya, Bhairahawa, Belahiya 32900, Nepal",
+      "claude": {
+        "placenameAR": "فندق لومبيني إنترناشيونال، بايراهاوا، نيبال",
+        "addressAR": "سونولي، بيلاهيا، بايراهاوا، بيلاهيا 32900، نيبال",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق لومبيني الدولي، بايراهاوا، نيبال",
+        "addressAR": "سونولي، بيلاهيا، بايراهاوا، بيلاهيا 32900، نيبال",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 41,
+      "placeId": "Drv_1772781872588_x93g0019",
+      "type": "hotel",
+      "lat": 33.210102,
+      "lng": -96.60391,
+      "placenameEN": "Temple Gift Shop,McKinney,United States",
+      "addressEN": "2301 Woodlawn Rd, McKinney, TX 75071, USA",
+      "claude": {
+        "placenameAR": "متجر تيمبل جيفت شوب، ماكينني، الولايات المتحدة",
+        "addressAR": "2301 طريق وودلون، ماكينني، تكساس 75071، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "متجر هدايا تيمبل، ماكيني، الولايات المتحدة",
+        "addressAR": "2301 شارع وودلون، ماكيني، تكساس 75071، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 42,
+      "placeId": "Drv_1772709784818_xgu90009",
+      "type": "hotel",
+      "lat": 19.102501,
+      "lng": 72.888612,
+      "placenameEN": "Hotel Peninsula Grand,Andheri,India",
+      "addressEN": "Hotel Peninsula Grand, Junction, Lokmanya Tilak Nagar, Saki Naka, Andheri, Mumbai, Maharashtra 400072, India",
+      "claude": {
+        "placenameAR": "فندق بينينسولا جراند، أندهيري، الهند",
+        "addressAR": "فندق بينينسولا جراند، جانكشن، لوكمانيا تيلاك ناجار، ساكي ناكا، أندهيري، مومباي، ماهاراشترا 400072، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق بينينسولا غراند، أنديري، الهند",
+        "addressAR": "فندق بينينسولا غراند، جانكشن، لوكمانيا تيلاك ناغار، ساكي ناكا، أنديري، مومباي، ماهاراشترا 400072، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 43,
+      "placeId": "Drv_1778050709034_otf00002",
+      "type": "hotel",
+      "lat": 30.274302,
+      "lng": -97.734464,
+      "placenameEN": "US Marine Corps Software Factory, Austin, United States",
+      "addressEN": "1300 Red River St, Austin, TX 78701, USA",
+      "claude": {
+        "placenameAR": "مصنع البرمجيات التابع لفيلق مشاة البحرية الأمريكية، أوستن، الولايات المتحدة",
+        "addressAR": "1300 Red River شارع، أوستن، TX 78701، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مصنع البرمجيات التابع لسلاح مشاة البحرية الأمريكية، أوستن، الولايات المتحدة",
+        "addressAR": "1300 شارع ريد ريفر، أوستن، تكساس 78701، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 44,
+      "placeId": "Drv_1774703156598_gluv0018",
+      "type": "hotel",
+      "lat": 30.971311,
+      "lng": 76.473178,
+      "placenameEN": "Indian Institute Of Technology–Ropar (IIT–Ropar),Rupnagar,India",
+      "addressEN": "Rupnagar, Bara Phool, Punjab 140001, India",
+      "claude": {
+        "placenameAR": "معهد الهند للتكنولوجيا–روپر (آي آي تي–روپر)، روپناغار، الهند",
+        "addressAR": "روپناغار، بارا فول، پنجاب 140001، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "المعهد الهندي للتكنولوجيا – روبار (IIT–Ropar)، روبناغار، الهند",
+        "addressAR": "روبناغار، بارا فول، البنجاب 140001، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 45,
+      "placeId": "Drv_1772697890744_ij0t0007",
+      "type": "hotel",
+      "lat": 26.161814,
+      "lng": 91.771678,
+      "placenameEN": "Greenwood Resort City Point,Guwahati,India",
+      "addressEN": "GS Rd, Opposite Rajib Bhawan, Bhangagarh, Guwahati, Assam 781005, India",
+      "claude": {
+        "placenameAR": "منتجع جرينوود سيتي بوينت، جوهاتي، الهند",
+        "addressAR": "جي إس طريق، مقابل راجيب بهاوان، بهانجاجاره، جوهاتي، آسام 781005، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "منتجع غرينوود سيتي بوينت، غواهاتي، الهند",
+        "addressAR": "شارع جي إس، مقابل راجيب بهاوان، بانغاجار، غواهاتي، آسام 781005، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 46,
+      "placeId": "Drv_1771836893945_ecre0002",
+      "type": "hotel",
+      "lat": 21.316759,
+      "lng": 86.725385,
+      "placenameEN": "MODERN HOTEL AND RESTAURANT,Soro,India",
+      "addressEN": "DAHISADA, Soro, Jaganathpur, Odisha 756045, India",
+      "claude": {
+        "placenameAR": "مودرن هوتل أند ريستوران، سورو، الهند",
+        "addressAR": "داهيسادا، سورو، جاجاناثبور، أوديشا 756045، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق ومطعم عصري، سورو، الهند",
+        "addressAR": "داهيسادا، سورو، جاغاناثبور، أوديشا 756045، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 47,
+      "placeId": "Drv_1778503858545_myzh0019",
+      "type": "hotel",
+      "lat": 41.103762,
+      "lng": 29.020997,
+      "placenameEN": "ITU Mustafa Inan Library, İstanbul, Türkiye",
+      "addressEN": "İTÜ Ayazağa Kampüsü, Reşitpaşa Mh., Reşitpaşa, 34485 Sarıyer/İstanbul, Türkiye",
+      "claude": {
+        "placenameAR": "مكتبة آيتو مصطفى إنان، إسطنبول، تركيا",
+        "addressAR": "حرم آيتو أيازاغا، حي الرشيد باشا، الرشيد باشا، 34485 ساريير/إسطنبول، تركيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مكتبة مصطفى إينان التابعة للاتحاد الدولي للاتصالات، إسطنبول، تركيا",
+        "addressAR": "حرم جامعة إسطنبول التقنية في أيازاغا، حي رشيتباشا، رشيتباشا، 34485 ساريير/إسطنبول، تركيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 48,
+      "placeId": "Drv_1772776915292_hhnx0001",
+      "type": "hotel",
+      "lat": 13.045714,
+      "lng": 80.256918,
+      "placenameEN": "Welcomhotel By ITC Hotels - Cathedral Road,Chennai,India",
+      "addressEN": "Cathedral Rd, Parthasarathypuram, Teynampet, Chennai, Tamil Nadu 600086, India",
+      "claude": {
+        "placenameAR": "ويلكمهوتل باي آي تي سي هوتلز - شارع كاتدرائي، تشيناي، الهند",
+        "addressAR": "شارع كاتدرائي، بارثاساراثيبورام، تينامبت، تشيناي، تاميل نادو 600086، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق ويلكوم من سلسلة فنادق ITC - شارع الكاتدرائية، تشيناي، الهند",
+        "addressAR": "شارع كاتدرائية، بارثاساراثيبورام، تينامبيت، تشيناي، تاميل نادو 600086، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 49,
+      "placeId": "Drv_1772700979879_f4940062",
+      "type": "hotel",
+      "lat": 27.146579,
+      "lng": 78.388868,
+      "placenameEN": "Firozabad Railway Station,Firozabad,India",
+      "addressEN": "Railway station, Sanjay Singh Colony, Om Nagar Colony, Firozabad, Uttar Pradesh 283203, India",
+      "claude": {
+        "placenameAR": "محطة فيروزآباد للسكك الحديدية، فيروزآباد، الهند",
+        "addressAR": "محطة السكك الحديدية، مستعمرة سانجاي سينغ، مستعمرة أوم ناغار، فيروزآباد، أوتار براديش 283203، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة سكة حديد فيروزاباد، فيروزاباد، الهند",
+        "addressAR": "محطة السكك الحديدية، مستوطنة سانجاي سينغ، مستوطنة أوم ناغار، فيروزاباد، أوتار براديش 283203، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 50,
+      "placeId": "Drv_1772708075115_vdoe0021",
+      "type": "hotel",
+      "lat": 9.020304,
+      "lng": 38.760003,
+      "placenameEN": "Sheraton Addis, a Luxury Collection Hotel, Addis Ababa,Addis Ababa,Ethiopia",
+      "addressEN": "Taitu St, Addis Ababa 1000, Ethiopia",
+      "claude": {
+        "placenameAR": "شيراتون أديس، فندق لاكشري كوليكشن، أديس أبابا، أديس أبابا، إثيوبيا",
+        "addressAR": "شارع تايتو، أديس أبابا 1000، إثيوبيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق شيراتون أديس، أحد فنادق \"ذا لوكشري كوليكشن\"، أديس أبابا، أديس أبابا، إثيوبيا",
+        "addressAR": "شارع تايتو، أديس أبابا 1000، إثيوبيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 51,
+      "placeId": "Drv_1772697882398_sxuc0001",
+      "type": "hotel",
+      "lat": 21.422804,
+      "lng": 39.820086,
+      "placenameEN": "Hilton Hotel & Convention Jabal Omar Makkah,مكة,Saudi Arabia",
+      "addressEN": "Jabal Omar, طريق ابراهيم الخليل، الشبيكة، مكة 21955, Saudi Arabia",
+      "claude": {
+        "placenameAR": "فندق هيلتون و كونفنشن جبل عمر مكة، مكة، المملكة العربية السعودية",
+        "addressAR": "جبل عمر، طريق ابراهيم الخليل، الشبيكة، مكة 21955، المملكة العربية السعودية",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق ومركز مؤتمرات هيلتون جبل عمر، مكة المكرمة، المملكة العربية السعودية",
+        "addressAR": "جبل عمر، طريق إبراهيم الخليل، الشبيكة، مكة 21955، المملكة العربية السعودية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 52,
+      "placeId": "Drv_1774689521892_5b070012",
+      "type": "hotel",
+      "lat": 48.804865,
+      "lng": 2.120355,
+      "placenameEN": "Palace of Versailles,Versailles,France",
+      "addressEN": "Place d'Armes, 78000 Versailles, France",
+      "claude": {
+        "placenameAR": "قصر فيرسايل، فيرسايل، فرنسا",
+        "addressAR": "بلاص د آرمز، 78000 فيرسايل، فرنسا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "قصر فرساي، فرساي، فرنسا",
+        "addressAR": "ساحة أرم، 78000 فرساي، فرنسا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 53,
+      "placeId": "Drv_1774689646066_z59s0037",
+      "type": "hotel",
+      "lat": 1.334865,
+      "lng": 103.781197,
+      "placenameEN": "Bukit Timah Railway Station Community Node,Singapore,Singapore",
+      "addressEN": "Rail Corridor, Singapore",
+      "claude": {
+        "placenameAR": "محطة بوكيت تيماه للسكك الحديدية مجتمع عقدة، سنغافورة، سنغافورة",
+        "addressAR": "ممر السكك الحديدية، سنغافورة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مركز المجتمع بمحطة سكة حديد بوكيت تيماه، سنغافورة، سنغافورة",
+        "addressAR": "ممر السكك الحديدية، سنغافورة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 54,
+      "placeId": "Drv_1774689532406_e0pl0033",
+      "type": "hotel",
+      "lat": 34.134115,
+      "lng": -118.321548,
+      "placenameEN": "Hollywood Sign,Los Angeles,United States",
+      "addressEN": "Los Angeles, CA 90068, USA",
+      "claude": {
+        "placenameAR": "علامة هوليوود، لوس أنجلوس، الولايات المتحدة",
+        "addressAR": "لوس أنجلوس، كاليفورنيا 90068، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "لافتة هوليوود، لوس أنجلوس، الولايات المتحدة",
+        "addressAR": "لوس أنجلوس، كاليفورنيا 90068، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 55,
+      "placeId": "Drv_1774689530099_43t80031",
+      "type": "hotel",
+      "lat": 39.29697,
+      "lng": -76.595655,
+      "placenameEN": "Johns Hopkins Hospital,Baltimore,United States",
+      "addressEN": "601 N Caroline St, Baltimore, MD 21287, USA",
+      "claude": {
+        "placenameAR": "مستشفى جونز هوبكنز، بالتيمور، الولايات المتحدة",
+        "addressAR": "601 شمال كارولين شارع، بالتيمور، ميريلاند 21287، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مستشفى جونز هوبكنز، بالتيمور، الولايات المتحدة",
+        "addressAR": "601 شارع نورث كارولين، بالتيمور، ماريلاند 21287، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 56,
+      "placeId": "Drv_1776420587434_3boe0003",
+      "type": "hotel",
+      "lat": 12.845357,
+      "lng": 77.663803,
+      "placenameEN": "Front Gate - IIIT Bangalore, Electronic City Phase I, Electronic City, Bengaluru, Karnataka, India",
+      "addressEN": "Electronic City Phase I, Electronic City, Bengaluru, Karnataka 560100, India",
+      "claude": {
+        "placenameAR": "فرونت جيت - آئي آئي آئي تي بنغالور، إلكترونيك سيتي فيز آئي، إلكترونيك سيتي، بنغالور، كرناتاكا، الهند",
+        "addressAR": "إلكترونيك سيتي فيز آئي، إلكترونيك سيتي، بنغالور، كرناتاكا 560100، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "البوابة الأمامية - معهد الهند للتكنولوجيا الدولي (IIIT) بنغالور، المرحلة الأولى من إلكترونيك سيتي، إلكترونيك سيتي، بنغالور، ولاية كارناتاكا، الهند",
+        "addressAR": "المرحلة الأولى من إلكترونيك سيتي، إلكترونيك سيتي، بنغالور، كارناتاكا 560100، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 57,
+      "placeId": "Drv_1772782494164_8neq0025",
+      "type": "hotel",
+      "lat": -7.967149,
+      "lng": 112.676678,
+      "placenameEN": "Cafe VLOG & resto manyong malang,Jawa Timur,Indonesia",
+      "addressEN": "Jl. Sekarpuro Residence, Sekaran, Sekarpuro, Kec. Pakis, Kabupaten Malang, Jawa Timur 65154, Indonesia",
+      "claude": {
+        "placenameAR": "كافيه في لوج آند ريستو مانيونج مالانج، جاوة تيمور، إندونيسيا",
+        "addressAR": "جل. سيكاربورو ريسيدنس، سيكاران، سيكاربورو، كيك. باكيس، كابوباتن مالانج، جاوة تيمور 65154، إندونيسيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مدونة فيديو لمقهى ومطعم في مانيونغ مالانغ، جاوة الشرقية، إندونيسيا",
+        "addressAR": "شارع سيكاربورو ريزيدنس، سيكاران، سيكاربورو، منطقة باكيس، مقاطعة مالانغ، جاوة الشرقية 65154، إندونيسيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 58,
+      "placeId": "Drv_1770203707751_n27h5et",
+      "type": "hotel",
+      "lat": 27.161209,
+      "lng": 78.034619,
+      "placenameEN": "Hotel Amar Yatri Niwas,Agra,India",
+      "addressEN": "Fatehabad Rd, Tourist Complex Area, Near Man Singh Palace, Vibhav Nagar, Tajganj, Agra, Uttar Pradesh 282001, India",
+      "claude": {
+        "placenameAR": "فندق أمار ياتري نيواس، أغرا، الهند",
+        "addressAR": "طريق فتحآباد، منطقة السياح كمبلكس، بالقرب من قصر مان سينغ، فيبهاف ناغار، تاجغانج، أغرا، أوتار براديش 282001، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق أمار ياتري نيواس، أغرا، الهند",
+        "addressAR": "شارع فاتهاباد، منطقة المجمع السياحي، بالقرب من قصر مان سينغ، فيبهاف ناغار، تاجغانج، أغرا، أوتار براديش 282001، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 59,
+      "placeId": "Drv_1772700540146_ve5r0026",
+      "type": "hotel",
+      "lat": 49.44704,
+      "lng": 11.08607,
+      "placenameEN": "Novotel Nuernberg Centre Ville,Nürnberg,Germany",
+      "addressEN": "Bahnhofstraße 12, 90402 Nürnberg, Germany",
+      "claude": {
+        "placenameAR": "نوفوتيل نويرنبيرج سينتر فيل، نورنبرج، ألمانيا",
+        "addressAR": "شارع بانهوفشتراسه 12، 90402 نورنبرج، ألمانيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "نوفوتيل نورنبرغ سنتر فيل، نورنبرغ، ألمانيا",
+        "addressAR": "شارع بانهوف 12، 90402 نورنبرغ، ألمانيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 60,
+      "placeId": "Drv_1772700544373_hnfi0027",
+      "type": "hotel",
+      "lat": 13.069645,
+      "lng": 80.198775,
+      "placenameEN": "Hotel Chennai Deluxe,Chennai,India",
+      "addressEN": "Block No 1, E Road Plot No 5, Koyambedu Market E Rd, Omni Bus Terminus, Virrugambakkam, Koyambedu, Chennai, Tamil Nadu 600107, India",
+      "claude": {
+        "placenameAR": "هوتل تشيناي ديلوكس، تشيناي، الهند",
+        "addressAR": "بلاك نمبر 1، طريق إي، بلوت نمبر 5، كويامبيدو ماركت إي آر دي، أومني باص ترمينس، فيروجامبكام، كويامبيدو، تشيناي، تاميل نادو 600107، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق تشيناي ديلوكس، تشيناي، الهند",
+        "addressAR": "الكتلة رقم 1، قطعة الأرض رقم 5 على الطريق E، طريق سوق كويامبيدو E، محطة حافلات أومني، فيروغامباكام، كويامبيدو، تشيناي، تاميل نادو 600107، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 61,
+      "placeId": "Drv_1772700535054_tgp30022",
+      "type": "hotel",
+      "lat": 6.58459,
+      "lng": 3.349421,
+      "placenameEN": "Lagos Marriott Hotel Ikeja,Lagos,Nigeria",
+      "addressEN": "122 Joel Ogunnaike St, Ikeja GRA, Lagos 100271, Lagos, Nigeria",
+      "claude": {
+        "placenameAR": "فندق لاغوس ماريوت إيكيجا، لاغوس، نيجيريا",
+        "addressAR": "122 شارع جويل أوغونايك، إيكيجا جي آر إيه، لاغوس 100271، لاغوس، نيجيريا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق ماريوت لاغوس إيكيجا، لاغوس، نيجيريا",
+        "addressAR": "122 شارع جويل أوغونايك، إيكيجا جرا، لاغوس 100271، لاغوس، نيجيريا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 62,
+      "placeId": "Drv_1771919879449_vtdf0002",
+      "type": "hotel",
+      "lat": 39.170887,
+      "lng": -94.501925,
+      "placenameEN": "Destiny Towers,Kansas City,United States",
+      "addressEN": "4250 N Newton Ave, Kansas City, MO 64117, USA",
+      "claude": {
+        "placenameAR": "ديستيني تاورز، كانساس سيتي، الولايات المتحدة",
+        "addressAR": "4250 N نيوتن جادة، كانساس سيتي، MO 64117، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "أبراج ديستيني، كانساس سيتي، الولايات المتحدة",
+        "addressAR": "4250 شارع نيوتن الشمالي، كانساس سيتي، ميزوري 64117، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 63,
+      "placeId": "Drv_1772803523302_vi7j0002",
+      "type": "hotel",
+      "lat": 36.024974,
+      "lng": -79.969148,
+      "placenameEN": "University Diner, High Point, United States",
+      "addressEN": "3802 Samet Dr, High Point, NC 27265, USA",
+      "claude": {
+        "placenameAR": "جامعة دينر، هاي بوينت، الولايات المتحدة",
+        "addressAR": "3802 ساميت طريق، هاي بوينت، NC 27265، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطعم \"يونيفرسيتي داينر\"، هاي بوينت، الولايات المتحدة",
+        "addressAR": "3802 شارع ساميت، هاي بوينت، نورث كارولاينا 27265، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 64,
+      "placeId": "Drv_1775296851729_fdn10007",
+      "type": "hotel",
+      "lat": 22.598503,
+      "lng": 88.36695,
+      "placenameEN": "Chittaranjan Mistanna Bhandar,Kolkata,India",
+      "addressEN": "AV School, 34B, Shyam Bazar St, near to Hati Bagan, Hati Bagan, Shyam Bazar, Kolkata, West Bengal 700005, India",
+      "claude": {
+        "placenameAR": "تشيتاراجان ميستانا بهاندار، كولكاتا، الهند",
+        "addressAR": "إيه في سكول، 34B، شارع شيام بازار، بالقرب من هاتي بجان، هاتي بجان، شيام بازار، كولكاتا، ويست بنجال 700005، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "تشيتارانجان ميستانا باندار، كولكاتا، الهند",
+        "addressAR": "مدرسة AV، 34B، شارع شيام بازار، بالقرب من هاتي باغان، هاتي باغان، شيام بازار، كولكاتا، ولاية البنغال الغربية 700005، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 65,
+      "placeId": "Drv_1772803515406_1v5t0001",
+      "type": "hotel",
+      "lat": 17.258152,
+      "lng": 80.001284,
+      "placenameEN": "Uppalamma Temple, Chegomma, India",
+      "addressEN": "Chegomma, Telangana 507170, India",
+      "claude": {
+        "placenameAR": "معبد أبالاما، تشيجوما، الهند",
+        "addressAR": "تشيجوما، تيلانجانا 507170، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "معبد أوبالاما، تشيغوما، الهند",
+        "addressAR": "تشيجوما، تيلانجانا 507170، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 66,
+      "placeId": "Drv_1772709783618_ntvg0008",
+      "type": "hotel",
+      "lat": 16.124188,
+      "lng": 73.898062,
+      "placenameEN": "Resort,Tambyachiwadi,India",
+      "addressEN": "Tambyachiwadi, Maharashtra 416210, India",
+      "claude": {
+        "placenameAR": "منتجع، تامبياتشيوادي، الهند",
+        "addressAR": "تامبياتشيوادي، ماهاراشترا 416210، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "منتجع، تامبياتشيوادي، الهند",
+        "addressAR": "تامبياتشيوادي، ماهاراشترا 416210، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 67,
+      "placeId": "Drv_1768596982273",
+      "type": "hotel",
+      "lat": 51.552263,
+      "lng": -0.140833,
+      "placenameEN": "The Queen of Sheba Restaurant,England,United Kingdom",
+      "addressEN": "12 Fortess Rd, London NW5 2EU, UK",
+      "claude": {
+        "placenameAR": "مطعم ملكة سبأ، إنجلترا، المملكة المتحدة",
+        "addressAR": "12 فورتس رود، لندن NW5 2EU، المملكة المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطعم \"ملكة سبأ\"، إنجلترا، المملكة المتحدة",
+        "addressAR": "12 شارع فورتيس، لندن NW5 2EU، المملكة المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 68,
+      "placeId": "Drv_1772708075798_a2o50023",
+      "type": "hotel",
+      "lat": 30.911587,
+      "lng": 75.849329,
+      "placenameEN": "Ludhiana Railway Station,Ludhiana,India",
+      "addressEN": "Near Ghanta Ghar, Jagraon bridge entry gate, railway station, Kamla Nehru Market, Old Ludhiana, Ludhiana, Punjab 141008, India",
+      "claude": {
+        "placenameAR": "محطة لودهيانا للسكك الحديدية، لودهيانا، الهند",
+        "addressAR": "بالقرب من غانتا غار، بوابة دخول جسر جاغراون، محطة السكك الحديدية، سوق كاملا نهرو، لودهيانا القديمة، لودهيانا، البنجاب 141008، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة لوديانا للسكك الحديدية، لوديانا، الهند",
+        "addressAR": "بالقرب من غانتا غار، بوابة مدخل جسر جاغراون، محطة السكك الحديدية، سوق كاملا نهرو، لوديانا القديمة، لوديانا، البنجاب 141008، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 69,
+      "placeId": "Drv_1772715506357_d8xx0003",
+      "type": "hotel",
+      "lat": 42.261948,
+      "lng": -78.662626,
+      "placenameEN": "Holiday Valley Resort,Ellicottville,United States",
+      "addressEN": "6557 Holiday Valley Rd, Ellicottville, NY 14731, USA",
+      "claude": {
+        "placenameAR": "منتجع هوليداي فالي، إليكوتفيل، الولايات المتحدة",
+        "addressAR": "6557 Holiday Valley Rd، إليكوتفيل، NY 14731، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "منتجع هوليداي فالي، إليكوتفيل، الولايات المتحدة",
+        "addressAR": "6557 طريق هوليداي فالي، إليكوتفيل، نيويورك 14731، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 70,
+      "placeId": "Drv_1775459046049_wbwl0009",
+      "type": "hotel",
+      "lat": 34.820885,
+      "lng": 135.522871,
+      "placenameEN": "Osaka University,Suita,Japan",
+      "addressEN": "Administration Bureau, 1-1 Yamadaoka, Suita, Osaka 565-0871, Japan",
+      "claude": {
+        "placenameAR": "جامعة أوساكا، سويتا، اليابان",
+        "addressAR": "مكتب الإدارة، 1-1 يامادا أوكا، سويتا، أوساكا 565-0871، اليابان",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "جامعة أوساكا، سويتا، اليابان",
+        "addressAR": "مكتب الإدارة، 1-1 يامادوكا، سويتا، أوساكا 565-0871، اليابان",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 71,
+      "placeId": "Drv_1775296770347_ol040005",
+      "type": "hotel",
+      "lat": 22.602271,
+      "lng": 88.373354,
+      "placenameEN": "Shyambazar Petrol Pump,Kolkata,India",
+      "addressEN": "43a, Barrackpore Trunk Rd, Bidhan Sarani, Baghbazar, Kolkata, West Bengal 700003, India",
+      "claude": {
+        "placenameAR": "شيامبازار بترول بامب، كولكاتا، الهند",
+        "addressAR": "43a، باراكبور ترانك رود، بيدهان ساراني، باغبازار، كولكاتا، ويست بنغال 700003، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة وقود شيامبازار، كولكاتا، الهند",
+        "addressAR": "43أ، طريق باراكبور الرئيسي، بيدان ساراني، باغبازار، كولكاتا، ولاية البنغال الغربية 700003، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 72,
+      "placeId": "Drv_1772799465942_t64m0007",
+      "type": "hotel",
+      "lat": 40.128389,
+      "lng": -4.431815,
+      "placenameEN": "Hôtel,Hormigos,Spain",
+      "addressEN": "45910 Hormigos, Toledo, Spain",
+      "claude": {
+        "placenameAR": "هوتيل، هورميغوس، إسبانيا",
+        "addressAR": "45910 هورميغوس، توليدو، إسبانيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق، هورميغوس، إسبانيا",
+        "addressAR": "45910 هورميغوس، توليدو، إسبانيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 73,
+      "placeId": "Drv_1778246952761_tm8j0007",
+      "type": "hotel",
+      "lat": 22.529488,
+      "lng": 88.365681,
+      "placenameEN": "Sector v, Kolkata, India",
+      "addressEN": "Sidco Global Tower, CN Block, Sector V, Bidhannagar, Kolkata, West Bengal 700019, India",
+      "claude": {
+        "placenameAR": "قطاع 5، كالكتا، الهند",
+        "addressAR": "برج سيدكو جلوبال، كي إن بلوك، قطاع 5، بيدهاننجار، كالكتا، ويست بنغال 700019، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "القطاع الخامس، كولكاتا، الهند",
+        "addressAR": "برج سيدكو جلوبال، مبنى سي إن، القطاع الخامس، بيداناجار، كولكاتا، ولاية البنغال الغربية 700019، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 74,
+      "placeId": "Drv_1768553236593",
+      "type": "hotel",
+      "lat": 36.727013,
+      "lng": 51.114308,
+      "placenameEN": "Mazandaran Industrial Group,Abbasabad,Iran",
+      "addressEN": "Mazandaran Province, Abbasabad, Coastal Hwy, P4G7+RP3, Iran",
+      "claude": {
+        "placenameAR": "مازندران إندستريال جروپ، عباس آباد، إيران",
+        "addressAR": "محافظة مازندران، عباس آباد، طريق سريع ساحلي، P4G7+RP3، إيران",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مجموعة مازانداران الصناعية، عباس أباد، إيران",
+        "addressAR": "محافظة مازندران، عباس أباد، الطريق السريع الساحلي، P4G7+RP3، إيران",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 75,
+      "placeId": "ext_1768225111631",
+      "type": "hotel",
+      "lat": 22.566354,
+      "lng": 88.356065,
+      "placenameEN": "Hotel Diamond inn,Kolkata,India",
+      "addressEN": "3, Chandni Chowk St, Near Sabir Hotel, Chandni Chawk, Bowbazar, Kolkata, West Bengal 700072, India",
+      "claude": {
+        "placenameAR": "فندق دايموند إن، كولكاتا، الهند",
+        "addressAR": "3، شارع تشاندني تشاوك، بالقرب من فندق صابر، تشاندني تشاوك، بوبازار، كولكاتا، البنغال الغربية 700072، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق \"دايموند إن\"، كولكاتا، الهند",
+        "addressAR": "3 شارع تشاندني تشوك، بالقرب من فندق سابير، تشاندني تشوك، بوبازار، كولكاتا، ولاية البنغال الغربية 700072، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 76,
+      "placeId": "Drv_1768291341681",
+      "type": "hotel",
+      "lat": 51.875462,
+      "lng": -0.372755,
+      "placenameEN": "London Luton Airport,England,United Kingdom",
+      "addressEN": "Airport Way, Luton LU2 9LY, UK",
+      "claude": {
+        "placenameAR": "مطار لندن لوتون، إنجلترا، المملكة المتحدة",
+        "addressAR": "طريق المطار، لوتون LU2 9LY، المملكة المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار لندن لوتون، إنجلترا، المملكة المتحدة",
+        "addressAR": "طريق المطار، لوتون LU2 9LY، المملكة المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 77,
+      "placeId": "Drv_1771328471413",
+      "type": "hotel",
+      "lat": 22.515804,
+      "lng": 88.291875,
+      "placenameEN": "Sarkarpool kali mandir,Kolkata,India",
+      "addressEN": "164/A/5, 164/A/5, Budge Budge Trunk Rd, Bandal Para, Sarkarpool, Jagannath Nagar, Taratala, Kolkata, Maheshtala, West Bengal 700143, India",
+      "claude": {
+        "placenameAR": "معبد ساركاربول كالي، كولكاتا، الهند",
+        "addressAR": "164/A/5, 164/A/5, طريق بدج بدج ترانك، باندال بارا، ساركاربول، جاجاناث ناجار، تاراتالا، كولكاتا، ماهيشتالا، البنغال الغربية 700143، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "معبد ساركاربول كالي، كولكاتا، الهند",
+        "addressAR": "164/A/5، 164/A/5، طريق بودج بودج ترانك، باندال بارا، ساركاربول، جاغاناث ناغار، تاراتالا، كولكاتا، ماهيشتالا، ولاية البنغال الغربية 700143، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 78,
+      "placeId": "Drv_1772697904252_zx6h0014",
+      "type": "hotel",
+      "lat": 21.214293,
+      "lng": 81.659423,
+      "placenameEN": "Resort,Tikrapara,India",
+      "addressEN": "3, Dhamtari Rd, near MMI Hospital, Bhilai, Lalpur, Raipur, Tikrapara, Chhattisgarh 492015, India",
+      "claude": {
+        "placenameAR": "ريسورت، تيكراپارا، الهند",
+        "addressAR": "3، طريق دامتاري، بالقرب من مستشفى ام ام آي، بيلاي، لالپور، رايپور، تيكراپارا، تشهاتيسجاره 492015، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "منتجع، تيكرابارا، الهند",
+        "addressAR": "3، طريق دامتاري، بالقرب من مستشفى MMI، بيلاي، لالبور، رايبور، تيكرابارا، تشاتيسغاره 492015، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 79,
+      "placeId": "Drv_1772697923150_j04z0024",
+      "type": "hotel",
+      "lat": 25.197197,
+      "lng": 55.274376,
+      "placenameEN": "Burj Khalifa,Dubai,United Arab Emirates",
+      "addressEN": "1 Sheikh Mohammed bin Rashid Blvd - Burj Khalifa - Downtown Dubai - Dubai - United Arab Emirates",
+      "claude": {
+        "placenameAR": "برج خليفة، دبي، الإمارات العربية المتحدة",
+        "addressAR": "1 شيخ محمد بن راشد بوليفارد - برج خليفة - داونتاون دبي - دبي - الإمارات العربية المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "برج خليفة، دبي، الإمارات العربية المتحدة",
+        "addressAR": "1 شارع الشيخ محمد بن راشد - برج خليفة - وسط مدينة دبي - دبي - الإمارات العربية المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 80,
+      "placeId": "Drv_1768460816606",
+      "type": "hotel",
+      "lat": 22.589897,
+      "lng": 88.430806,
+      "placenameEN": "Hotel O Moon Regency,Kolkata,India",
+      "addressEN": "AK 103 salt lake sector 2 salt lake city , kolkata, Bridge, near 8 no Island, AF Block, Sector II, Kestopur, Kolkata, West Bengal 700091, India",
+      "claude": {
+        "placenameAR": "هوتل أو مون ريجنسي، كولكاتا، الهند",
+        "addressAR": "Aك 103 سولت ليك سيكتور 2 سولت ليك سيتي، كولكاتا، بريدج، بالقرب من 8 نو آيلاند، إيإف بلوك، سيكتور II، كيستوبور، كولكاتا، ويست بنغال 700091، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق أو مون ريجنسي، كولكاتا، الهند",
+        "addressAR": "AK 103، قطاع سولت ليك 2، مدينة سولت ليك، كولكاتا، الجسر، بالقرب من الجزيرة رقم 8، مجمع AF، القطاع الثاني، كيستوبور، كولكاتا، ولاية البنغال الغربية 700091، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 81,
+      "placeId": "Drv_1772700986869_1s9p0065",
+      "type": "hotel",
+      "lat": 30.735279,
+      "lng": 76.786296,
+      "placenameEN": "Hotel Jullundur 18,Chandigarh,India",
+      "addressEN": "SCO 20/1, Sector 18D, Sector 18, Chandigarh, 160018, India",
+      "claude": {
+        "placenameAR": "هوتل جولندور 18، تشانديجاره، الهند",
+        "addressAR": "إس سي أو 20/1، سيكتور 18د، سيكتور 18، تشانديجاره، 160018، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق جولوندور 18، شانديغار، الهند",
+        "addressAR": "SCO 20/1، القطاع 18D، القطاع 18، شانديغار، 160018، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 82,
+      "placeId": "Drv_1772708047819_o8hv0011",
+      "type": "hotel",
+      "lat": 26.723913,
+      "lng": 88.414266,
+      "placenameEN": "Siliguri Junction Station,Siliguri,India",
+      "addressEN": "Siliguri Jct Rd, Ward 1, Patiram Jote, Siliguri, West Bengal 734003, India",
+      "claude": {
+        "placenameAR": "محطة سيليجوري جانكشن، سيليجوري، الهند",
+        "addressAR": "طريق سيليجوري جانكشن، وارد 1، باتيرام جوتي، سيليجوري، ويست بنغال 734003، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة سيلجوري جانكشن، سيلجوري، الهند",
+        "addressAR": "طريق سيلجوري جانكشن، الحي 1، باتيرام جوت، سيلجوري، ولاية البنغال الغربية 734003، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 83,
+      "placeId": "Drv_1772708081506_1rdy0025",
+      "type": "hotel",
+      "lat": 28.978067,
+      "lng": 77.675082,
+      "placenameEN": "Meerut City Station,Meerut,India",
+      "addressEN": "Meerut - Karnal Rd, Sark Colony, Sector 7, Shradhapuri Phase 1, Meerut, Uttar Pradesh 250002, India",
+      "claude": {
+        "placenameAR": "محطة ميرت سيتي، ميرت، الهند",
+        "addressAR": "طريق ميرت - كارنال، مستعمرة سارك، القطاع 7، شرادهابوري المرحلة 1، ميرت، أوتار براديش 250002، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة مدينة ميروت، ميروت، الهند",
+        "addressAR": "طريق ميروت - كارنال، مستعمرة سارك، القطاع 7، شرادابوري المرحلة 1، ميروت، أوتار براديش 250002، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 84,
+      "placeId": "Drv_1774679073915_h0ab0002",
+      "type": "hotel",
+      "lat": 22.471303,
+      "lng": 88.389484,
+      "placenameEN": "Patuli Jheel Park,Kolkata,India",
+      "addressEN": "Raktima Rd, Block H, Block E, Baishnabghata Patuli Twp, Garia, Kolkata, West Bengal 700094, India",
+      "claude": {
+        "placenameAR": "پاتولی جھیل پارک، کولکاتا، الهند",
+        "addressAR": "راکتیما رڈ، بلاک ایچ، بلاک ای، بیشناب غاتا پاتولی ٹاؤن شپ، گاریا، کولکاتا، ویسٹ بنگال 700094، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "حديقة باتولي جيل، كولكاتا، الهند",
+        "addressAR": "شارع راكتيما، المربع H، المربع E، بيشنابغاتا باتولي تاونشيب، غاريا، كولكاتا، ولاية البنغال الغربية 700094، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 85,
+      "placeId": "Drv_1772700546881_aavs0031",
+      "type": "hotel",
+      "lat": 24.470743,
+      "lng": 39.603416,
+      "placenameEN": "Novotel Hotel,Madinah,Saudi Arabia",
+      "addressEN": "6848 عمرو بن العاص،, Al Manakhah, 2145, Madinah 42311, Saudi Arabia",
+      "claude": {
+        "placenameAR": "نوفوتيل هوتيل، المدينة، المملكة العربية السعودية",
+        "addressAR": "6848 عمرو بن العاص، المنخة، 2145، المدينة 42311، المملكة العربية السعودية",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق نوفوتيل، المدينة المنورة، المملكة العربية السعودية",
+        "addressAR": "6848 عمرو بن العاص، المنخاة، 2145، المدينة المنورة 42311، المملكة العربية السعودية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 86,
+      "placeId": "Drv_1772708041429_uc8q0005",
+      "type": "hotel",
+      "lat": 22.637739,
+      "lng": 75.884422,
+      "placenameEN": "Skyline Resort & Convention Center,Indore,India",
+      "addressEN": "Indore Bypass, Opposite Tejaji Nagar Police Station, Near Khandwa Road, Kelod Kartal, Indore, Morod, Madhya Pradesh 452020, India",
+      "claude": {
+        "placenameAR": "سكاي لاين ريزورت اند كونفنشن سنتر، إندور، الهند",
+        "addressAR": "إندور بايباس، مقابل محطة شرطة تيجاجي ناجار، بالقرب من طريق خانديوا، كيلود كارتال، إندور، مورود، ماديا براديش 452020، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "منتجع ومركز مؤتمرات سكايلاين، إندور، الهند",
+        "addressAR": "طريق إندور الالتفافي، مقابل مركز شرطة تيجاجي ناغار، بالقرب من طريق خاندوا، كيلود كارتال، إندور، مورود، ماديا براديش 452020، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 87,
+      "placeId": "Drv_1772700535390_qcdu0024",
+      "type": "hotel",
+      "lat": 13.009849,
+      "lng": 80.220465,
+      "placenameEN": "ITC HOTEL,Chennai,India",
+      "addressEN": "Akshaya100, 109, Velachery Main Rd, Little Mount, Guindy, Chennai, Tamil Nadu 600032, India",
+      "claude": {
+        "placenameAR": "آي تي سي هوتل، تشيناي، الهند",
+        "addressAR": "أكشايا100, 109, فيلاتشيري مين رود، ليتل ماونت، جويندي، تشيناي، تاميل نادو 600032، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق ITC، تشيناي، الهند",
+        "addressAR": "Akshaya100، 109، طريق فيلاشيري الرئيسي، ليتل ماونت، غيندي، تشيناي، تاميل نادو 600032، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 88,
+      "placeId": "Drv_1778292636633_kn1q0011",
+      "type": "hotel",
+      "lat": 21.660497,
+      "lng": 39.171845,
+      "placenameEN": "Jeddah Airport - Terminal 1, Jeddah, Saudi Arabia",
+      "addressEN": "King Abdulaziz International Airport, King Abdulaziz International Airport, Jeddah 23635, Saudi Arabia",
+      "claude": {
+        "placenameAR": "مطار جدة - الصالة 1، جدة، المملكة العربية السعودية",
+        "addressAR": "مطار الملك عبدالعزيز الدولي، مطار الملك عبدالعزيز الدولي، جدة 23635، المملكة العربية السعودية",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار جدة - المبنى رقم 1، جدة، المملكة العربية السعودية",
+        "addressAR": "مطار الملك عبد العزيز الدولي، مطار الملك عبد العزيز الدولي، جدة 23635، المملكة العربية السعودية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 89,
+      "placeId": "Drv_1772781192508_y27w0012",
+      "type": "hotel",
+      "lat": 26.863232,
+      "lng": 81.02423,
+      "placenameEN": "Stay Fit N Active Physiotherapy,Lucknow,India",
+      "addressEN": "1/005, opposite ICICI Bank, Vinamra Khand, Gomti Nagar, Lucknow, Uttar Pradesh 226010, India",
+      "claude": {
+        "placenameAR": "ستي فيت إن أكتيف فيزيوثيرابي، لكناؤ، الهند",
+        "addressAR": "1/005، مقابل آي سي آي سي آي بنك، فيناميرا خاند، جومتي ناجار، لكناؤ، أوتار براديش 226010، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "عيادة \"ستاي فيت إن أكتيف\" للعلاج الطبيعي، لكناو، الهند",
+        "addressAR": "1/005، مقابل بنك ICICI، فينامرا خاند، غومتي ناغار، لكناو، أوتار براديش 226010، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 90,
+      "placeId": "Drv_1772708038036_vns30002",
+      "type": "hotel",
+      "lat": 28.512946,
+      "lng": 80.147734,
+      "placenameEN": "Stay,Puranpur,India",
+      "addressEN": "Puranpur, Uttar Pradesh 262122, India",
+      "claude": {
+        "placenameAR": "ستاي، بورانبور، الهند",
+        "addressAR": "بورانبور، أوتار براديش 262122، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "ستاي، بورانبور، الهند",
+        "addressAR": "بورانبور، أوتار براديش 262122، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 91,
+      "placeId": "Drv_1772700947772_28jh0044",
+      "type": "hotel",
+      "lat": 25.25154,
+      "lng": 55.368307,
+      "placenameEN": "Dubai International Airport,Dubai,United Arab Emirates",
+      "addressEN": "Airport Rd - Al Garhoud - Dubai - United Arab Emirates",
+      "claude": {
+        "placenameAR": "مطار دبي الدولي، دبي، الإمارات العربية المتحدة",
+        "addressAR": "طريق المطار - الجرهاء - دبي - الإمارات العربية المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار دبي الدولي، دبي، الإمارات العربية المتحدة",
+        "addressAR": "طريق المطار - الغردود - دبي - الإمارات العربية المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 92,
+      "placeId": "Drv_1777374459079_o5sm0002",
+      "type": "hotel",
+      "lat": 23.164889,
+      "lng": 72.685107,
+      "placenameEN": "Google Fintech One Building, Gandhinagar, India",
+      "addressEN": "Plot No 53c, Road 5D, Zone 5, Gujarat International Finance Tec-City, Gandhinagar, Gujarat 382050, India",
+      "claude": {
+        "placenameAR": "جوجل فينتك ون بيلدينج، غاندينغار، الهند",
+        "addressAR": "بلات نمبر 53c، طريق 5D، زون 5، غوجارات انترناشيونال فاينانس تك-سيتي، غاندينغار، غوجارات 382050، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مبنى «جوجل فينتك وان»، غانديناغار، الهند",
+        "addressAR": "القطعة رقم 53c، الطريق 5D، المنطقة 5، مدينة غوجارات الدولية للتمويل والتكنولوجيا، غانديناغار، غوجارات 382050، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 93,
+      "placeId": "Drv_1771919054522_gh2u0001",
+      "type": "hotel",
+      "lat": 19.236524,
+      "lng": 84.269846,
+      "placenameEN": "Hotel Budu International Residency,Khasada,India",
+      "addressEN": "Main road Mahendragada Near Jiranga Temple And, Waterfall, Khasada, Mahendragada, Odisha 761017, India",
+      "claude": {
+        "placenameAR": "فندق بودو إنترناشيونال رزيدنسي، خاسادا، الهند",
+        "addressAR": "طريق ماين ماهندراجادا بالقرب من معبد جيرانجا و، ووترفول، خاسادا، ماهندراجادا، أوديشا 761017، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق بودو إنترناشونال ريزيدنسي، خاسادا، الهند",
+        "addressAR": "الطريق الرئيسي في ماهيندراغادا، بالقرب من معبد جيرانغا والشلال، خاسادا، ماهيندراغادا، أوديشا 761017، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 94,
+      "placeId": "Drv_1772711030206_64cd0026",
+      "type": "hotel",
+      "lat": 23.781755,
+      "lng": 86.419818,
+      "placenameEN": "HOTEL,Dhanbad,India",
+      "addressEN": "Dhanbad, Jharkhand 826007, India",
+      "claude": {
+        "placenameAR": "فندق، ধনবাদ، الهند",
+        "addressAR": "ধনবাদ، جهارخاند 826007، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق، دانباد، الهند",
+        "addressAR": "دانباد، جارخاند 826007، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 95,
+      "placeId": "Drv_1775801292825_25bg0007",
+      "type": "hotel",
+      "lat": 22.654884,
+      "lng": 88.357691,
+      "placenameEN": "Dakshineswar Kali Temple,Kolkata,India",
+      "addressEN": "Dakshineswar, Kolkata, West Bengal 700035, India",
+      "claude": {
+        "placenameAR": "معبد داكشينيسوار كالي، كولكاتا، الهند",
+        "addressAR": "داكشينيسوار، كولكاتا، بنغال الغربية 700035، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "معبد داكشينيسوار كالي، كولكاتا، الهند",
+        "addressAR": "داكشينيسوار، كولكاتا، ولاية البنغال الغربية 700035، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 96,
+      "placeId": "Drv_1768656886415",
+      "type": "hotel",
+      "lat": 18.766195,
+      "lng": 98.982246,
+      "placenameEN": "Lamoon Thai Massage,Tambon Pa Daet,Thailand",
+      "addressEN": "7 5, Tambon Pa Daet, Amphoe Mueang Chiang Mai, Chang Wat Chiang Mai 50100, Thailand",
+      "claude": {
+        "placenameAR": "لامون تاي ماساج، تمبون با ديت، تايلاند",
+        "addressAR": "7 5، تمبون با ديت، امفوي موانج تشيانج ماي، تشانج وات تشيانج ماي 50100، تايلاند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "لامون تاي ماساج، تامبون با ديت، تايلاند",
+        "addressAR": "7 5، تامبون با دايت، أمفو موانغ شيانغ ماي، مقاطعة شيانغ ماي 50100، تايلاند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 97,
+      "placeId": "Drv_1772700559778_ovv90039",
+      "type": "hotel",
+      "lat": 40.700924,
+      "lng": -74.015161,
+      "placenameEN": "Statue of Liberty Lookout,New York,United States",
+      "addressEN": "Battery Park Underpass, New York, NY 10004, USA",
+      "claude": {
+        "placenameAR": "تمثال الحرية لوكاوت، نيويورك، الولايات المتحدة",
+        "addressAR": "ممر باتري بارك السفلي، نيويورك، نيويورك 10004، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "منصة مشاهدة تمثال الحرية، نيويورك، الولايات المتحدة",
+        "addressAR": "نفق باتري بارك، نيويورك، NY 10004، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 98,
+      "placeId": "Drv_1772803737122_u5q40009",
+      "type": "hotel",
+      "lat": 35.660404,
+      "lng": 51.36837,
+      "placenameEN": "Mosque, Tehran, Iran",
+      "addressEN": "Tehran Province, Tehran, کوچه تاجیک، M969+589, Iran",
+      "claude": {
+        "placenameAR": "مسجد، طهران، إيران",
+        "addressAR": "محافظة طهران، طهران، كوچه تاجيك، M969+589، إيران",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مسجد، طهران، إيران",
+        "addressAR": "محافظة طهران، طهران، كوتشه طاجيك، M969+589، إيران",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 99,
+      "placeId": "Drv_1779179990062_bsg80029",
+      "type": "hotel",
+      "lat": 31.604809,
+      "lng": 74.57411,
+      "placenameEN": "Attari - Wagah Border, Hardo Rattan, India",
+      "addressEN": "Grand Trunk Rd, Wagah, Hardo Rattan, Punjab 143108, India",
+      "claude": {
+        "placenameAR": "أتاري - واغة الحدود، هاردو راتان، الهند",
+        "addressAR": "جراند ترانك طريق، واغة، هاردو راتان، البنجاب 143108، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "حدود أتاري - واغاه، هاردو راتان، الهند",
+        "addressAR": "طريق غراند ترانك، واغاه، هاردو راتان، البنجاب 143108، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 100,
+      "placeId": "Drv_1768731824312",
+      "type": "hotel",
+      "lat": 21.34301,
+      "lng": 86.764993,
+      "placenameEN": "Hotel Highway Inn,Bahanaga,India",
+      "addressEN": "NH 16, BahanagaBazar, Bahanaga, Odisha 756042, India",
+      "claude": {
+        "placenameAR": "فندق هايواي إن، بهاناغا، الهند",
+        "addressAR": "NH 16، بهاناغا بازار، بهاناغا، أوديشا 756042، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق هايواي إن، باهاناغا، الهند",
+        "addressAR": "NH 16، باهاناغا بازار، باهاناغا، أوديشا 756042، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 101,
+      "placeId": "Drv_1775801326723_rkki0009",
+      "type": "hotel",
+      "lat": 22.552735,
+      "lng": 88.397642,
+      "placenameEN": "Dhapa,Kolkata,India",
+      "addressEN": "Tangra, Kolkata, West Bengal 700105, India",
+      "claude": {
+        "placenameAR": "ظھاپا، كولكاتا، الھند",
+        "addressAR": "تانغرا، كولكاتا، ويست بنغال 700105، الھند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "دابا، كولكاتا، الهند",
+        "addressAR": "تانغرا، كولكاتا، ولاية البنغال الغربية 700105، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 102,
+      "placeId": "Drv_1772697922663_jrpr0023",
+      "type": "hotel",
+      "lat": 28.525869,
+      "lng": 77.188171,
+      "placenameEN": "Qutub Minar Parking,New Delhi,India",
+      "addressEN": "Seth Sarai, Mehrauli, New Delhi, Delhi 110030, India",
+      "claude": {
+        "placenameAR": "موقف قطب منار، نيو دلهي، الهند",
+        "addressAR": "سيث سراي، مهراولي، نيو دلهي، دلهي 110030، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "موقف سيارات قطب مينار، نيودلهي، الهند",
+        "addressAR": "سيث ساراي، ميهراولي، نيودلهي، دلهي 110030، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 103,
+      "placeId": "Drv_1772879565094_hlls0010",
+      "type": "hotel",
+      "lat": 25.775542,
+      "lng": -80.196387,
+      "placenameEN": "Government Center Train Station,Miami,United States",
+      "addressEN": "111 NW 1st St, Miami, FL 33132, USA",
+      "claude": {
+        "placenameAR": "محطة قطار حكومة سنتر، ميامي، الولايات المتحدة",
+        "addressAR": "111 شارع NW 1st، ميامي، FL 33132، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة قطار \"جافرنمنت سنتر\"، ميامي، الولايات المتحدة",
+        "addressAR": "111 شارع 1 شمال غرب، ميامي، فلوريدا 33132، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 104,
+      "placeId": "Drv_1778484844626_rnf90018",
+      "type": "hotel",
+      "lat": 28.563411,
+      "lng": 77.216197,
+      "placenameEN": "Aiims, delhi, New Delhi, India",
+      "addressEN": "Masjid Moth Rd, Gautam Nagar, New Delhi, Delhi 110049, India",
+      "claude": {
+        "placenameAR": "إيمس، دلهي، نيو دلهي، الهند",
+        "addressAR": "طريق مسجد موث، غوتام ناغر، نيو دلهي، دلهي 110049، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "معهد أييمس، دلهي، نيودلهي، الهند",
+        "addressAR": "شارع مسجد موث، غوتام ناغار، نيودلهي، دلهي 110049، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 105,
+      "placeId": "Drv_1774950401825_pwi00021",
+      "type": "hotel",
+      "lat": 22.686808,
+      "lng": 88.444525,
+      "placenameEN": "New barrackpore station,Kolkata,India",
+      "addressEN": "327, Bankim Chatterjee Rd, New Barrakpur, Kolkata, West Bengal 700131, India",
+      "claude": {
+        "placenameAR": "محطة نيو بارك پور، كولكاتا، الهند",
+        "addressAR": "327، طريق بانكيم تشاتيرجي، نيو بارك پور، كولكاتا، ويست بنغال 700131، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة باراكبور الجديدة، كولكاتا، الهند",
+        "addressAR": "327، شارع بانكيم تشاترجي، نيو باراكبور، كولكاتا، ولاية البنغال الغربية 700131، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 106,
+      "placeId": "Drv_1768557233531",
+      "type": "hotel",
+      "lat": 35.70948,
+      "lng": 51.401268,
+      "placenameEN": "Espinas International Hotel,Tehran,Iran",
+      "addressEN": "Tehran Province, Tehran, Farah Abad, No, Valiasr Square, ،, Keshavarz Blvd, No. 126, Iran",
+      "claude": {
+        "placenameAR": "فندق إسبينص إنترناشيونال، طهران، إيران",
+        "addressAR": "محافظة طهران، طهران، فراه آباد، رقم، ميدان وليعصر، ،، جادة كشاورز، رقم 126، إيران",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق إسبيناس الدولي، طهران، إيران",
+        "addressAR": "محافظة طهران، طهران، فرح أباد، رقم، ساحة فالياسر، ،، شارع كيشافارز، رقم 126، إيران",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 107,
+      "placeId": "Drv_1772700512427_95pp0008",
+      "type": "hotel",
+      "lat": 19.060193,
+      "lng": 72.859942,
+      "placenameEN": "Bandra Kurla Complex,Mumbai,India",
+      "addressEN": "5, Bandra Kurla Complex Rd, G Block BKC, Bandra Kurla Complex, Bandra East, Mumbai, Maharashtra 400051, India",
+      "claude": {
+        "placenameAR": "بندرا كورلا كومبلكس، مومباي، الهند",
+        "addressAR": "5، طريق بندرا كورلا كومبلكس، جي بلوك بي كي سي، بندرا كورلا كومبلكس، بندرا إيست، مومباي، ماهاراشترا 400051، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مجمع باندرا كورلا، مومباي، الهند",
+        "addressAR": "5، طريق مجمع باندرا كورلا، المبنى G، مجمع باندرا كورلا، باندرا الشرقية، مومباي، ماهاراشترا 400051، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 108,
+      "placeId": "Drv_1772700530475_xpcw0017",
+      "type": "hotel",
+      "lat": 18.668089,
+      "lng": 73.768774,
+      "placenameEN": "Hotel Pune Gate Garden Family Restaurant,Pimpri-Chinchwad,India",
+      "addressEN": "Parmar Industrial Complex, Old Mumbai - Pune Hwy, Block B6, Sector G, Transport Nagar, Nigdi, Pimpri-Chinchwad, Maharashtra 411044, India",
+      "claude": {
+        "placenameAR": "هوتل بوني جيت جاردن فاميلي ريستوران، بيمبري-تشينشواد، الهند",
+        "addressAR": "بارمار إندستريال كومبليكس، طريق سريع مومباي - بوني القديم، بلوك B6، سيكتور G، ترانسبورت ناجر، نيجدي، بيمبري-تشينشواد، ماهاراشترا 411044، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطعم \"بون جيت جاردن فاميلي\" التابع لفندق بون جيت جاردن، بيمبري-تشينشواد، الهند",
+        "addressAR": "مجمع بارمار الصناعي، الطريق السريع القديم بين مومباي وبوني، المربع B6، القطاع G، ترانسبورت ناغار، نيغدي، بيمبري-تشينشواد، ماهاراشترا 411044، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 109,
+      "placeId": "Drv_1779175869368_e1n70014",
+      "type": "hotel",
+      "lat": 26.503868,
+      "lng": 87.120639,
+      "placenameEN": "Harinagara PHC, Harinagara, Nepal",
+      "addressEN": "Harinagara, Nepal",
+      "claude": {
+        "placenameAR": "هارينا غارا بي إتش سي، هارينا غارا، نيبال",
+        "addressAR": "هارينا غارا، نيبال",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مركز الرعاية الصحية الأولية في هاريناجارا، هاريناجارا، نيبال",
+        "addressAR": "هاريناجارا، نيبال",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 110,
+      "placeId": "Drv_1772700548555_75nj0034",
+      "type": "hotel",
+      "lat": 12.845215,
+      "lng": 77.660169,
+      "placenameEN": "Electronic City,Bengaluru,India",
+      "addressEN": "Electronic City Phase I, Electronic City, Bengaluru, Karnataka 560100, India",
+      "claude": {
+        "placenameAR": "إلكترونيك سيتي، بنغالور، الهند",
+        "addressAR": "إلكترونيك سيتي فيز آي، إلكترونيك سيتي، بنغالور، كارناتاكا 560100، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "إلكترونيك سيتي، بنغالور، الهند",
+        "addressAR": "المرحلة الأولى من إلكترونيك سيتي، إلكترونيك سيتي، بنغالور، كارناتاكا 560100، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 111,
+      "placeId": "Drv_1775719476712_3auy0001",
+      "type": "hotel",
+      "lat": 22.622093,
+      "lng": 88.445691,
+      "placenameEN": "Pipal Tree Hotel, Kolkata, India",
+      "addressEN": "AS/464, Major Arterial Road(South-East, Noapara, Hatiara, Newtown, Kolkata, West Bengal 700157, India",
+      "claude": {
+        "placenameAR": "فندق بيبال تري، كولكاتا، الهند",
+        "addressAR": "AS/464، طريق سريع ماجور آرتيريال (جنوب شرق)، نوابارا، هاتيارا، نيوتاون، كولكاتا، بنغال الغربية 700157، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق بيبال تري، كولكاتا، الهند",
+        "addressAR": "AS/464، الطريق السريع الرئيسي (جنوب شرق، نوابارا، هاتيارا، نيوتاون، كولكاتا، ولاية البنغال الغربية 700157، الهند)",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 112,
+      "placeId": "Drv_1775801466129_0gnw0015",
+      "type": "hotel",
+      "lat": 52.309578,
+      "lng": 4.941006,
+      "placenameEN": "Holiday Inn Amsterdam - Arena Towers by IHG,Amsterdam,Netherlands",
+      "addressEN": "Hoogoorddreef 66A, Building A, 1101 BE Amsterdam, Netherlands",
+      "claude": {
+        "placenameAR": "هوليداي إن أمستردام - أرينا تاورز باي آي إتش جي، أمستردام، هولندا",
+        "addressAR": "هوجوردريف 66A، مبنى A، 1101 BE أمستردام، هولندا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق هوليداي إن أمستردام - أرينا تاورز من IHG، أمستردام، هولندا",
+        "addressAR": "Hoogoorddreef 66A، المبنى A، 1101 BE أمستردام، هولندا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 113,
+      "placeId": "Drv_1772715502931_rf600001",
+      "type": "hotel",
+      "lat": 17.434615,
+      "lng": 78.387129,
+      "placenameEN": "Smaaash Hyderabad,Madhapur,India",
+      "addressEN": "near Durgam Cheruvu, Level 5, TA 01/02, Inorbit Mall Rd, APIIC Software Layout, HITEC City, Madhapur, Hyderabad, Telangana 500081, India",
+      "claude": {
+        "placenameAR": "سماش حيدر أباد، مادهابور، الهند",
+        "addressAR": "بالقرب من دورجام تشيروفو، المستوى 5، تي إيه 01/02، طريق إينوربيت مول، أيبيك سوفتوير لايآوت، هايتك سيتي، مادهابور، حيدر أباد، تيلانجانا 500081، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "سماش حيدر أباد، مادابور، الهند",
+        "addressAR": "بالقرب من دورغام شيروفو، الطابق الخامس، TA 01/02، طريق إن أوربيت مول، منطقة APIIC للبرمجيات، مدينة HITEC، مادهابور، حيدر أباد، تيلانجانا 500081، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 114,
+      "placeId": "Drv_1775296326955_96010002",
+      "type": "hotel",
+      "lat": 22.495046,
+      "lng": 88.317144,
+      "placenameEN": "Bose Residency,Kolkata,India",
+      "addressEN": "17/1, Bhupen Roy Rd, Jadu Colony, Behala, Kolkata, West Bengal 700034, India",
+      "claude": {
+        "placenameAR": "بوز ريسيدنسي، كولكاتا، الهند",
+        "addressAR": "17/1، بوبن روي رود، جادو كولوني، بيهالا، كولكاتا، ويست بنغال 700034، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "إقامة بوز، كولكاتا، الهند",
+        "addressAR": "17/1، شارع بوبين روي، مستعمرة جادو، بهالا، كولكاتا، ولاية البنغال الغربية 700034، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 115,
+      "placeId": "Drv_1772799430234_ovmo0001",
+      "type": "hotel",
+      "lat": 34.893302,
+      "lng": 136.937665,
+      "placenameEN": "Handa Post Office,Handa,Japan",
+      "addressEN": "1-chōme-５-2 Tōyōchō, Handa, Aichi 475-8799, Japan",
+      "claude": {
+        "placenameAR": "هاندا بوست أوفس، هاندا، اليابان",
+        "addressAR": "1-chōme-５-2 توयوتشو، هاندا، آيتشي 475-8799، اليابان",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مكتب بريد هاندا، هاندا، اليابان",
+        "addressAR": "1-chōme-5-2 تويوتشو، هاندا، آيتشي 475-8799، اليابان",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 116,
+      "placeId": "Drv_1775801341009_teag0010",
+      "type": "hotel",
+      "lat": 22.558983,
+      "lng": 88.332701,
+      "placenameEN": "Princep Ghat Park,Kolkata,India",
+      "addressEN": "PRINCEP GHAT BABU GHAT BABU GHAT, H85M+H3W, Kolkata, West Bengal 700021, India",
+      "claude": {
+        "placenameAR": "بارك برينسيب غات، كولكاتا، الهند",
+        "addressAR": "برينسيب غات باب غات باب غات، H85M+H3W، كولكاتا، ويست بنغال 700021، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "حديقة برينسب غات، كولكاتا، الهند",
+        "addressAR": "برينسيب غات بابو غات، H85M+H3W، كولكاتا، ولاية البنغال الغربية 700021، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 117,
+      "placeId": "Drv_1772776934834_7wlk0008",
+      "type": "hotel",
+      "lat": 22.31477,
+      "lng": 70.802241,
+      "placenameEN": "Rajkot Station,Rajkot,India",
+      "addressEN": "Junction, Railway Station Rd, Junction Plot, Rajkot, Gujarat 360001, India",
+      "claude": {
+        "placenameAR": "محطة راجكوت، راجكوت، الهند",
+        "addressAR": "التقاطع، طريق محطة السكة الحديد، قطعة التقاطع، راجكوت، غوجارات 360001، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة راجكوت، راجكوت، الهند",
+        "addressAR": "تقاطع، طريق محطة السكك الحديدية، قطعة أرض التقاطع، راجكوت، غوجارات 360001، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 118,
+      "placeId": "Drv_1774689521932_zt0a0013",
+      "type": "hotel",
+      "lat": 41.371485,
+      "lng": 2.18003,
+      "placenameEN": "Cruise port Terminal South - World Trade Center,Barcelona,Spain",
+      "addressEN": "World Trade Center s/n, Ciutat Vella, 08039 Barcelona, Spain",
+      "claude": {
+        "placenameAR": "ميناء الرحلات البحرية محطة ساوث - مركز التجارة العالمي، برشلونة، إسبانيا",
+        "addressAR": "مركز التجارة العالمي s/n، سيوتات فيلا، 08039 برشلونة، إسبانيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة ميناء الرحلات البحرية الجنوبية - مركز التجارة العالمي، برشلونة، إسبانيا",
+        "addressAR": "مركز التجارة العالمي، سياتات فيلا، 08039 برشلونة، إسبانيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 119,
+      "placeId": "Drv_1770204300809_mcdse5c",
+      "type": "hotel",
+      "lat": 41.058187,
+      "lng": 28.979373,
+      "placenameEN": "Hilton Istanbul Bomonti Hotel & Conference Center,Istanbul,Turkey",
+      "addressEN": "Merkez, Silahşör Cd. No:42, 34381 Şişli/İstanbul, Türkiye",
+      "claude": {
+        "placenameAR": "فندق هيلتون إسطنبول بوموتي والمركز المؤتمري، إسطنبول، تركيا",
+        "addressAR": "مركز، جادة سيلاحشور رقم 42، 34381 شيشلي/إسطنبول، تركيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق ومركز مؤتمرات هيلتون إسطنبول بومونتي، إسطنبول، تركيا",
+        "addressAR": "مركز، شارع سلاهشور رقم 42، 34381 شيشلي/إسطنبول، تركيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 120,
+      "placeId": "Drv_1779175668756_metb0010",
+      "type": "hotel",
+      "lat": 31.595924,
+      "lng": 74.488077,
+      "placenameEN": "National Bank Batapur, Lahore, Pakistan",
+      "addressEN": "kott abdullah khan batapur, Main Grand Trunk Rd, Attoke Awan, Lahore, Pakistan",
+      "claude": {
+        "placenameAR": "البنك الوطني باتابور، لاهور، باكستان",
+        "addressAR": "كوٹ عبدالله خان باتابور، طريق سريع جراند ترانك الرئيسي، عطوك أوان، لاهور، باكستان",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "البنك الوطني في باتابور، لاهور، باكستان",
+        "addressAR": "كوت عبد الله خان باتابور، الطريق الرئيسي غراند ترانك، أتوكي أوان، لاهور، باكستان",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 121,
+      "placeId": "Drv_1772697891744_3ene0008",
+      "type": "hotel",
+      "lat": -6.244913,
+      "lng": 106.875549,
+      "placenameEN": "Best Western Premier The Hive,Daerah Khusus Ibukota Jakarta,Indonesia",
+      "addressEN": "Jl. DI. Panjaitan, RT.7/RW.11, Cipinang Cempedak, Kecamatan Jatinegara, Kota Jakarta Timur, Daerah Khusus Ibukota Jakarta 13340, Indonesia",
+      "claude": {
+        "placenameAR": "بست ويسترن بريمير ذا هايف، دائرة خاصة إبوكوتا جاكرتا، إندونيسيا",
+        "addressAR": "جل. دي. آي. بانجايتان، آر تي.7/آر دبليو.11، تشيبينانج تشيمبيداك، كيجاماتان جاتينيجارا، كوتا جاكرتا تيمور، دائرة خاصة إبوكوتا جاكرتا 13340، إندونيسيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق بيست ويسترن بريميير ذا هايف، منطقة العاصمة جاكرتا، إندونيسيا",
+        "addressAR": "شارع دي. آي. بانجايتان، RT.7/RW.11، سيبينانغ سيمبيداك، منطقة جاتينجارا، مدينة جاكرتا الشرقية، منطقة العاصمة جاكرتا الخاصة 13340، إندونيسيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 122,
+      "placeId": "Drv_1774689523114_a1f20018",
+      "type": "hotel",
+      "lat": -33.861137,
+      "lng": 151.212646,
+      "placenameEN": "Cruise Terminal Sydney,Sydney,Australia",
+      "addressEN": "Circular Quay, Sydney NSW 2000, Australia",
+      "claude": {
+        "placenameAR": "محطة كروز سيدني، سيدني، أستراليا",
+        "addressAR": "سيركيولار كي، سيدني نيو ساوث ويلز 2000، أستراليا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة الرحلات البحرية في سيدني، سيدني، أستراليا",
+        "addressAR": "سيركولار كواي، سيدني، نيو ساوث ويلز 2000، أستراليا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 123,
+      "placeId": "Drv_1774689525067_te3j0025",
+      "type": "hotel",
+      "lat": 48.879384,
+      "lng": 2.283644,
+      "placenameEN": "Palais des Congrès de Paris,Paris,France",
+      "addressEN": "2 Pl de la Pte Maillot, 75017 Paris, France",
+      "claude": {
+        "placenameAR": "باليه ديه كونجريه دو باريس، باريس، فرنسا",
+        "addressAR": "2 بليس دو لا بورت مايو، 75017 باريس، فرنسا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "قصر المؤتمرات في باريس، باريس، فرنسا",
+        "addressAR": "2 ساحة بريت مايو، 75017 باريس، فرنسا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 124,
+      "placeId": "ext_1768225103833",
+      "type": "hotel",
+      "lat": 22.566354,
+      "lng": 88.356065,
+      "placenameEN": "Hotel Diamond inn,Kolkata,India",
+      "addressEN": "3, Chandni Chowk St, Near Sabir Hotel, Chandni Chawk, Bowbazar, Kolkata, West Bengal 700072, India",
+      "claude": {
+        "placenameAR": "هوتل ديمونド إن، كولكاتا، الهند",
+        "addressAR": "3، شارع تشاندني تشاوك، بالقرب من فندق صابر، تشاندني تشاوك، بوبازار، كولكاتا، بنغال الغربية 700072، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق \"دايموند إن\"، كولكاتا، الهند",
+        "addressAR": "3 شارع تشاندني تشوك، بالقرب من فندق سابير، تشاندني تشوك، بوبازار، كولكاتا، ولاية البنغال الغربية 700072، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 125,
+      "placeId": "Drv_1768980559554",
+      "type": "hotel",
+      "lat": 1.9344,
+      "lng": 103.358729,
+      "placenameEN": "Rawa Safaris Sdn. Bhd.,Johor,Malaysia",
+      "addressEN": "No 1, Tourist Centre, 86800, Mersing, Johor, 81000, Johor, Malaysia",
+      "claude": {
+        "placenameAR": "راوا سفاريس إس دي إن. بي إتش دي.، جوهور، ماليزيا",
+        "addressAR": "رقم 1، مركز السياح، 86800، ميرسينج، جوهور، 81000، جوهور، ماليزيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "شركة راوا سفاريز المحدودة، جوهور، ماليزيا",
+        "addressAR": "رقم 1، المركز السياحي، 86800، ميرسينغ، جوهور، 81000، جوهور، ماليزيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 126,
+      "placeId": "Drv_1772700960247_zvi20050",
+      "type": "hotel",
+      "lat": 21.193848,
+      "lng": 81.350942,
+      "placenameEN": "Resort,Bhilai,India",
+      "addressEN": "Sector 6, Bhilai, Chhattisgarh 490006, India",
+      "claude": {
+        "placenameAR": "منتجع، بيلاي، الهند",
+        "addressAR": "سيكتر 6، بيلاي، تشهاتيسجاره 490006، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "منتجع، بهيلاي، الهند",
+        "addressAR": "القطاع 6، بهيلاي، تشاتيسغاره 490006، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 127,
+      "placeId": "Drv_1772697889597_3m700006",
+      "type": "hotel",
+      "lat": 12.844122,
+      "lng": 77.656547,
+      "placenameEN": "Bangalore Bioinnovation Centre (BBC),Bengaluru,India",
+      "addressEN": "Helix Biotech Park, IBAB Campus, Electronic City Phase I, Electronic City, Bengaluru, Karnataka 560100, India",
+      "claude": {
+        "placenameAR": "مركز بنغالور بيوإينوفيشن (بي بي سي)، بنغالور، الهند",
+        "addressAR": "هيليكس بيوتك بارك، آي بي إيه بي كامبس، إلكترونيك سيتي فيز 1، إلكترونيك سيتي، بنغالور، كارناتاكا 560100، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مركز بنغالور للابتكار البيولوجي (BBC)، بنغالور، الهند",
+        "addressAR": "مجمع هيليكس بيوتك بارك، حرم IBAB، المرحلة الأولى من إلكترونيك سيتي، إلكترونيك سيتي، بنغالورو، كارناتاكا 560100، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 128,
+      "placeId": "Drv_1778329068211_xgcf0016",
+      "type": "hotel",
+      "lat": 6.587205,
+      "lng": 3.378275,
+      "placenameEN": "Ojota Bus Stop Lagos, Lagos, Nigeria",
+      "addressEN": "Ojota Pedestrian Bridge 1, Ojota, Lagos 101233, Lagos, Nigeria",
+      "claude": {
+        "placenameAR": "محطة أوجوتا للحافلات لاغوس، لاغوس، نيجيريا",
+        "addressAR": "جسر أوجوتا للمشاة 1، أوجوتا، لاغوس 101233، لاغوس، نيجيريا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة حافلات أوجوتا، لاغوس، نيجيريا",
+        "addressAR": "جسر أوجوتا للمشاة 1، أوجوتا، لاغوس 101233، لاغوس، نيجيريا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 129,
+      "placeId": "Drv_1772781186234_t5mh0008",
+      "type": "hotel",
+      "lat": 51.904146,
+      "lng": 4.484591,
+      "placenameEN": "Hotel New York,Rotterdam,Netherlands",
+      "addressEN": "Koninginnenhoofd 1, 3072 AD Rotterdam, Netherlands",
+      "claude": {
+        "placenameAR": "هوتيل نيو يورك، روتردام، هولندا",
+        "addressAR": "كونينجينينهوفد 1, 3072 AD روتردام، هولندا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق نيويورك، روتردام، هولندا",
+        "addressAR": "كونينيننهوفد 1، 3072 AD روتردام، هولندا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 130,
+      "placeId": "Drv_1777639852978_mklu0008",
+      "type": "hotel",
+      "lat": 22.586364,
+      "lng": 88.358436,
+      "placenameEN": "Hati bagan, Kolkata, India",
+      "addressEN": "151, Balaram Dey St, Ganesh Talkies, Singhi Bagan, Ram Bagan, Kolkata, West Bengal 700006, India",
+      "claude": {
+        "placenameAR": "هاتي باغان، كولكاتا، الهند",
+        "addressAR": "151، شارع بالارام ديي، غانيش تاكيز، سينغي باغان، رام باغان، كولكاتا، ويست بنغال 700006، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "هاتي باغان، كولكاتا، الهند",
+        "addressAR": "151، شارع بالارام دي، غانيش تالكيز، سينغي باغان، رام باغان، كولكاتا، ولاية البنغال الغربية 700006، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 131,
+      "placeId": "Drv_1771505119426",
+      "type": "hotel",
+      "lat": 22.62179,
+      "lng": 88.440947,
+      "placenameEN": "Starwood Apartments Tower 4A,Kolkata,India",
+      "addressEN": "Starwood Apartments, Chinar Park, Sukanta Pally, Rajarhat, Kolkata, West Bengal 700052, India",
+      "claude": {
+        "placenameAR": "شقق ستاروود تاور 4A، كولكاتا، الهند",
+        "addressAR": "شقق ستاروود، تشينار بارك، سوكانتا بالي، راجارهات، كولكاتا، بنغال الغربية 700052، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "برج ستاروود للشقق 4A، كولكاتا، الهند",
+        "addressAR": "شقق ستاروود، تشينار بارك، سوكانتا بالي، راجارهات، كولكاتا، ولاية البنغال الغربية 700052، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 132,
+      "placeId": "Drv_1772781200570_wlji0016",
+      "type": "hotel",
+      "lat": 28.579866,
+      "lng": 77.189331,
+      "placenameEN": "The Leela Palace, New Delhi,New Delhi,India",
+      "addressEN": "Africa Ave, Diplomatic Enclave, Chanakyapuri, New Delhi, Delhi 110023, India",
+      "claude": {
+        "placenameAR": "ذا ليلا بالاس، نيو دلهي، نيو دلهي، الهند",
+        "addressAR": "جادة أفريقيا، الحي الدبلوماسي، تشانكياپوري، نيو دلهي، دلهي 110023، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق ليلا بالاس، نيودلهي، نيودلهي، الهند",
+        "addressAR": "شارع أفريكا، الحي الدبلوماسي، تشاناكيابوري، نيودلهي، دلهي 110023، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 133,
+      "placeId": "Drv_1768731863028",
+      "type": "hotel",
+      "lat": 20.924488,
+      "lng": 86.250804,
+      "placenameEN": "BABAMANI HOTEL,Panikoili,India",
+      "addressEN": "Jajpur Road, Panikoili, Balipasi, Odisha 755043, India",
+      "claude": {
+        "placenameAR": "فندق بابامني، بانيكويلي، الهند",
+        "addressAR": "طريق جاجبور، بانيكويلي، بالي باسي، أوديشا 755043، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق باباماني، بانيكويلي، الهند",
+        "addressAR": "طريق جاجبور، بانيكويلي، باليباسي، أوديشا 755043، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 134,
+      "placeId": "Drv_1771660877314_c0sp0001",
+      "type": "hotel",
+      "lat": 22.577174,
+      "lng": 88.432666,
+      "placenameEN": "Merlin Infinite,Kolkata,India",
+      "addressEN": "Merlin Infinite DN-51, Street Number 11, DN Block, Sector V, Bidhannagar, Kolkata, West Bengal 700091, India",
+      "claude": {
+        "placenameAR": "مرلين إنفينيت، كولكاتا، الهند",
+        "addressAR": "مرلين إنفينيت DN-51، شارع رقم 11، كتلة DN، قطاع V، بيدهاننجار، كولكاتا، البنغال الغربية 700091، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "ميرلين إنفينيت، كولكاتا، الهند",
+        "addressAR": "ميرلين إنفينيت DN-51، شارع رقم 11، مجمع DN، القطاع الخامس، بيداناجار، كولكاتا، ولاية البنغال الغربية 700091، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 135,
+      "placeId": "Drv_1772803548973_yv3h0006",
+      "type": "hotel",
+      "lat": 17.075206,
+      "lng": -96.723402,
+      "placenameEN": "SPA CACAO MASAJES TRADICIONALES, Oaxaca de Juárez, Mexico",
+      "addressEN": "C. José López Alavez 1403-INTERIOR 2, Barrio de Xochimilco, 68040 Oaxaca de Juárez, Oax., Mexico",
+      "claude": {
+        "placenameAR": "سبا كاكاو ماساخيس تراديسيونالس، واكساكا دي خوارس، المكسيك",
+        "addressAR": "شارع خوسيه لوبيز ألافيس 1403-إنتيريور 2، باريو دي خوتشيميلكو، 68040 واكساكا دي خوارس، أواكس.، المكسيك",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "سبا كاكاو للتدليك التقليدي، أواكساكا دي خواريز، المكسيك",
+        "addressAR": "C. José López Alavez 1403-INTERIOR 2، حي شوشيميلكو، 68040 أواكساكا دي خواريز، ولاية أواكساكا، المكسيك",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 136,
+      "placeId": "Drv_1778307942241_wc730015",
+      "type": "hotel",
+      "lat": 17.72409,
+      "lng": 83.307942,
+      "placenameEN": "Bus stand for 400 bus number, Visakhapatnam, India",
+      "addressEN": "RTC Complex Inner Road, RTC Complex, Dwaraka Nagar, Visakhapatnam, Andhra Pradesh 530020, India",
+      "claude": {
+        "placenameAR": "محطة الحافلات برقم 400 حافلة، فيسخاباتنام، الهند",
+        "addressAR": "طريق مجمع آر تي سي الداخلي، مجمع آر تي سي، دوارaka ناجار، فيسخاباتنام، آندرا براديش 530020، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة الحافلات الخاصة بالخط رقم 400، فيساكاباتنام، الهند",
+        "addressAR": "الطريق الداخلي لمجمع RTC، مجمع RTC، دواراكا ناغار، فيساكاباتنام، ولاية أندرا براديش 530020، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 137,
+      "placeId": "Drv_1772700958349_t18z0048",
+      "type": "hotel",
+      "lat": 17.448886,
+      "lng": 78.38319,
+      "placenameEN": "Hyderabad VAC, near Hitech City metro station,Hyderabad,India",
+      "addressEN": "Metro Station Hitech City, Patrika Nagar, HITEC City, Hyderabad, Telangana 500081, India",
+      "claude": {
+        "placenameAR": "هايدرآباد فاك، بالقرب من محطة مترو هايتك سيتي، هايدرآباد، الهند",
+        "addressAR": "محطة مترو هايتك سيتي، باتريكا ناجار، هايتك سيتي، هايدرآباد، تيلانجانا 500081، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مركز VAC في حيدر أباد، بالقرب من محطة مترو \"هايتك سيتي\"، حيدر أباد، الهند",
+        "addressAR": "محطة مترو \"هايتك سيتي\"، باتريكا ناغار، هايتك سيتي، حيدر أباد، تيلانغانا 500081، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 138,
+      "placeId": "Drv_1772708051474_k8l60013",
+      "type": "hotel",
+      "lat": 28.76748,
+      "lng": 77.145421,
+      "placenameEN": "Manali Hotel Rooms,Delhi,India",
+      "addressEN": "Grand Trunk Rd, Nangli Puna, Delhi, 110036, India",
+      "claude": {
+        "placenameAR": "فندق مانالي رومز، دلهي، الهند",
+        "addressAR": "طريق غراند ترانك، نانغلي بونا، دلهي، 110036، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "غرف فندق مانالي، دلهي، الهند",
+        "addressAR": "طريق غراند ترانك، نانغلي بونا، دلهي، 110036، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 139,
+      "placeId": "Drv_1777551102571_oagv0006",
+      "type": "hotel",
+      "lat": 25.27113,
+      "lng": 82.982425,
+      "placenameEN": "IIT BHU, Varanasi, India",
+      "addressEN": "IIT Gymkhana, Indian Institute of Technology Banaras Hindu University Campus, 7XCJ+FX3, Gandhi Nagar, Mohanpuri Colony, Karaundi, Varanasi, Uttar Pradesh 221005, India",
+      "claude": {
+        "placenameAR": "آي آي تي بي اتش يو، فاراناسي، الهند",
+        "addressAR": "آي آي تي جيمخانة، معهد الهند للتكنولوجيا جامعة بناريس هندو، 7XCJ+FX3، حي غاندي، مستعمرة موهان بوري، كاراوندي، فاراناسي، أوتار براديش 221005، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "معهد الهند للتكنولوجيا - جامعة بهارات، فاراناسي، الهند",
+        "addressAR": "IIT Gymkhana، حرم جامعة بناراس الهندوسية التابع للمعهد الهندي للتكنولوجيا، 7XCJ+FX3، غاندي ناغار، مستعمرة موهانبوري، كاروندي، فاراناسي، أوتار براديش 221005، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 140,
+      "placeId": "Drv_1771589951366_ncn40006",
+      "type": "hotel",
+      "lat": 40.986792,
+      "lng": 39.811345,
+      "placenameEN": "Mora Hotel,Trabzon,Türkiye",
+      "addressEN": "Devlet, Trabzon Rize Yolu, 61000 Ortahisar/Trabzon, Türkiye",
+      "claude": {
+        "placenameAR": "موراه هوتيل، طرابزون، تركيا",
+        "addressAR": "ديفليت، طريق طرابزون ريزي، 61000 أورتاهيسار/طرابزون، تركيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق مورا، طرابزون، تركيا",
+        "addressAR": "ديفليت، طريق طرابزون-ريزه، 61000 أورتاهيسار/طرابزون، تركيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 141,
+      "placeId": "Drv_1772708069027_3q2y0019",
+      "type": "hotel",
+      "lat": 12.973605,
+      "lng": 77.618403,
+      "placenameEN": "The Oberoi, Bengaluru,Bengaluru,India",
+      "addressEN": "37-39, Mahatma Gandhi Rd, Yellappa Garden, Yellappa Chetty Layout, Sivanchetti Gardens, Bengaluru, Karnataka 560001, India",
+      "claude": {
+        "placenameAR": "ذا أوبيرويّ، بنغالور، بنغالور، الهند",
+        "addressAR": "37-39، طريق ماهاتما غاندي، حديقة يلابا، تخطيط يلابا شيتي، حدائق سيفانشيتي، بنغالور، كارناتاكا 560001، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق أوبروي، بنغالور، بنغالور، الهند",
+        "addressAR": "37-39، شارع المهاتما غاندي، ييلابا غاردن، ييلابا تشيتي لايوت، سيفانشيتي غاردنز، بنغالورو، كارناتاكا 560001، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 142,
+      "placeId": "Drv_1772711015575_czsl0017",
+      "type": "hotel",
+      "lat": -37.595926,
+      "lng": 178.306651,
+      "placenameEN": "Nga Puriri Bed and Breakfast,Hicks Bay,New Zealand",
+      "addressEN": "5138 Te Araroa Road, Hicks Bay 4087, New Zealand",
+      "claude": {
+        "placenameAR": "نجا بوريري بيد آند بريكفاست، هيكس باي، نيوزيلندا",
+        "addressAR": "5138 تي أرارoa طريق، هيكس باي 4087، نيوزيلندا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "نزل \"نغا بوريري\"، هيكس باي، نيوزيلندا",
+        "addressAR": "5138 طريق تي أراروا، هيكس باي 4087، نيوزيلندا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 143,
+      "placeId": "Drv_1779176846985_k6h40021",
+      "type": "hotel",
+      "lat": 27.547334,
+      "lng": 82.792705,
+      "placenameEN": "Saunahwa chaturvedi gram, Vidhya Nagar, Nepal",
+      "addressEN": "Vidhya Nagar 32800, Nepal",
+      "claude": {
+        "placenameAR": "سونهوا چاتورویدي گرام، ویدھیا ناگر، نیپال",
+        "addressAR": "ویدھیا ناگر 32800، نیپال",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "قرية ساونهوا تشاتورفيدي، فيديا ناغار، نيبال",
+        "addressAR": "فيديا ناغار 32800، نيبال",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 144,
+      "placeId": "Drv_1774689520512_s5q80005",
+      "type": "hotel",
+      "lat": 1.305518,
+      "lng": 103.835509,
+      "placenameEN": "Mount Elizabeth Hospital,Singapore,Singapore",
+      "addressEN": "3 Mount Elizabeth, Singapore 228510",
+      "claude": {
+        "placenameAR": "مستشفى ماونت إليزابيث، سنغافورة، سنغافورة",
+        "addressAR": "3 ماونت إليزابيث، سنغافورة 228510",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مستشفى ماونت إليزابيث، سنغافورة، سنغافورة",
+        "addressAR": "3 ماونت إليزابيث، سنغافورة 228510",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 145,
+      "placeId": "Drv_1768395623272",
+      "type": "hotel",
+      "lat": 22.622646,
+      "lng": 88.440179,
+      "placenameEN": "Starwood,Kolkata,India",
+      "addressEN": "Starwood Housing Complex, Chinar Park, P.O Hatiara, TOWER-2, ASPIRA STARWOOD, Tegharia, Baguiati, Kolkata, West Bengal 700052, India",
+      "claude": {
+        "placenameAR": "ستاروود، كولكاتا، الهند",
+        "addressAR": "مجمع ستاروود السكني، تشينار بارك، صندوق بريد هاتيارا، تاور-2، أسبيرا ستاروود، تيغاريا، بaguياتي، كولكاتا، البنغال الغربية 700052، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "ستاروود، كولكاتا، الهند",
+        "addressAR": "مجمع ستاروود السكني، تشينار بارك، ص.ب. هاتيارا، برج 2، أسبيرا ستاروود، تيغاريا، باغياتي، كولكاتا، ولاية البنغال الغربية 700052، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 146,
+      "placeId": "Drv_1776762114356_tpqx0001",
+      "type": "hotel",
+      "lat": 22.57734,
+      "lng": 88.432286,
+      "placenameEN": "Drivado Transfers Pvt Ltd, Kolkata, India",
+      "addressEN": "Unit - 603, P S Srijan Tech Park, DN 52, Sector V, Bidhannagar, Kolkata, West Bengal 700091, India",
+      "claude": {
+        "placenameAR": "درايفادو ترانسفرز بي في تي ليمتد، كولكاتا، الهند",
+        "addressAR": "يونيت - 603، بي إس سريجان تيك بارك، دي إن 52، سيكتور في، بيدهاننجار، كولكاتا، ويست بنجال 700091، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "شركة \"دريفادو ترانسفيرز\" المحدودة، كولكاتا، الهند",
+        "addressAR": "الوحدة - 603، مجمع P S Srijan Tech Park، DN 52، القطاع الخامس، بيداناجار، كولكاتا، ولاية البنغال الغربية 700091، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 147,
+      "placeId": "Drv_1772709779779_rqo80007",
+      "type": "hotel",
+      "lat": 12.934988,
+      "lng": 100.8828,
+      "placenameEN": "Hilton Pattaya,Muang Pattaya,Thailand",
+      "addressEN": "333/101 Moo 9 Nongprue Muang Pattaya, Amphoe Bang Lamung, Chang Wat Chon Buri 20260, Thailand",
+      "claude": {
+        "placenameAR": "هيلتون باتايا، مวang باتايا، تايلاند",
+        "addressAR": "333/101 Moo 9 Nongprue Muang باتايا، Amphoe Bang Lamung، Chang Wat Chon Buri 20260، تايلاند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "فندق هيلتون باتايا، موانغ باتايا، تايلاند",
+        "addressAR": "333/101 مو 9 نونغبرو موانغ باتايا، أمفو بانغ لامونغ، مقاطعة تشون بوري 20260، تايلاند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 148,
+      "placeId": "Drv_1774689520568_sqef0007",
+      "type": "hotel",
+      "lat": 26.925794,
+      "lng": 75.823671,
+      "placenameEN": "The City Palace,Jaipur,India",
+      "addressEN": "Gangori Bazaar, J.D.A. Market, Kanwar Nagar, Jaipur, Rajasthan 302002, India",
+      "claude": {
+        "placenameAR": "ذا سيتي بالاس، جايبور، الهند",
+        "addressAR": "جانجوري بازار، جي.دي.إي. ماركت، كانوار ناجار، جايبور، راجاستان 302002، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "قصر المدينة، جايبور، الهند",
+        "addressAR": "بازار غانغوري، سوق ج.د.أ.، كانوار ناغار، جايبور، راجستان 302002، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 149,
+      "placeId": "Drv_1772697937947_wcft0028",
+      "type": "hotel",
+      "lat": 23.361669,
+      "lng": 85.345807,
+      "placenameEN": "Ranchi bus stand,Ranchi,India",
+      "addressEN": "Netaji Nagar, Kathartoli, Ranchi, Jharkhand 834001, India",
+      "claude": {
+        "placenameAR": "رانشي باص ستاند، رانشي، الهند",
+        "addressAR": "نيتاجي ناجار، كاثارتولي، رانشي، جهاركاند 834001، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة حافلات رانشي، رانشي، الهند",
+        "addressAR": "نيتاجي ناغار، كاثارتولي، رانشي، جاركاند 834001، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 150,
+      "placeId": "Drv_1770204335786_2au36pq",
+      "type": "airport",
+      "lat": -3.003015,
+      "lng": 16.932134,
+      "placenameEN": "Mushie,Mushie,The Democratic Republic of The Congo",
+      "addressEN": "Mushie, Democratic Republic of the Congo",
+      "claude": {
+        "placenameAR": "موشي، موشي، جمهورية الكونغو الديمقراطية",
+        "addressAR": "موشي، جمهورية الكونغو الديمقراطية",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "موشي، موشي، جمهورية الكونغو الديمقراطية",
+        "addressAR": "موشي، جمهورية الكونغو الديمقراطية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 151,
+      "placeId": "Drv_1770204347144_8c2dtuy",
+      "type": "airport",
+      "lat": 39.791515,
+      "lng": 106.803462,
+      "placenameEN": "Wuhai Airport,Wu Hai,China",
+      "addressEN": "Haibowan District, Wuhai, Inner Mongolia, China",
+      "claude": {
+        "placenameAR": "مطار وو هاي، وو هاي، الصين",
+        "addressAR": "منطقة هايبوان، وو هاي، منغوليا الداخلية، الصين",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار ووهاي، ووهاي، الصين",
+        "addressAR": "مقاطعة هايباوان، ووهاي، منغوليا الداخلية، الصين",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 152,
+      "placeId": "Drv_1770204339573_o74nmwl",
+      "type": "airport",
+      "lat": -36.956808,
+      "lng": 175.785144,
+      "placenameEN": "Whitianga,Whitianga  New Zealand,New Zealand",
+      "addressEN": "Mill Road, Whitianga, New Zealand",
+      "claude": {
+        "placenameAR": "ويتيانجا، ويتيانجا، نيوزيلندا، نيوزيلندا",
+        "addressAR": "طريق ميل، ويتيانجا، نيوزيلندا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "ويتيانغا، ويتيانغا  نيوزيلندا، نيوزيلندا",
+        "addressAR": "ميل رود، ويتيانغا، نيوزيلندا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 153,
+      "placeId": "Drv_1770204332040_tuffo56",
+      "type": "airport",
+      "lat": 63.755988,
+      "lng": 26.764898,
+      "placenameEN": "Kiuruvesi,Kiuruvesi,Finland",
+      "addressEN": "Kirkkoharjuntie, Kiuruvesi, Finland",
+      "claude": {
+        "placenameAR": "كيوروفيسي، كيوروفيسي، فنلندا",
+        "addressAR": "شارع كيركوهاريون، كيوروفيسي، فنلندا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "كيوروفيسي، كيوروفيسي، فنلندا",
+        "addressAR": "شارع كيركوهارجونتي، كيوروفيسي، فنلندا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 154,
+      "placeId": "Drv_1770204332040_gbjua2i",
+      "type": "airport",
+      "lat": 53.461878,
+      "lng": 6.814076,
+      "placenameEN": "Eemshaven Heliport,Het Hogeland,Netherlands",
+      "addressEN": "Borkumkade, Eemshaven, Het Hogeland, Netherlands",
+      "claude": {
+        "placenameAR": "مهبط هليكوبتر إيمشافن، هت هوجيلاند، هولندا",
+        "addressAR": "بوركومكاده، إيمشافن، هت هوجيلاند، هولندا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مهبط طائرات الهليكوبتر في إيمشافن، هيت هوجيلاند، هولندا",
+        "addressAR": "بوركومكادي، إيمشافن، هيت هوجيلاند، هولندا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 155,
+      "placeId": "Drv_1770204327012_o6tlgsc",
+      "type": "airport",
+      "lat": 34.728081,
+      "lng": -84.600602,
+      "placenameEN": "Gilmer Co,Ellijay,United States",
+      "addressEN": "Broad Street, Ellijay, GA, United States",
+      "claude": {
+        "placenameAR": "مقاطعة جيلمر، إليجاي، الولايات المتحدة",
+        "addressAR": "شارع برود، إليجاي، جورجيا، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مقاطعة جيلمر، إليجاي، الولايات المتحدة",
+        "addressAR": "شارع برود، إليجاي، جورجيا، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 156,
+      "placeId": "Drv_1770204330784_jdozvjo",
+      "type": "airport",
+      "lat": 43.960848,
+      "lng": -79.369842,
+      "placenameEN": "Markham,Toronto,Canada",
+      "addressEN": "Pharmacy Avenue, Scarborough, Toronto, ON, Canada",
+      "claude": {
+        "placenameAR": "ماركهام، تورنتو، كندا",
+        "addressAR": "جادة فارمسي، سكاربوروه، تورنتو، أون، كندا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "ماركهام، تورونتو، كندا",
+        "addressAR": "شارع فارماسي، سكاربورو، تورونتو، أونتاريو، كندا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 157,
+      "placeId": "Drv_1770204345884_9gh1fw0",
+      "type": "airport",
+      "lat": 47.092071,
+      "lng": 81.657568,
+      "placenameEN": "Urzhar Airport,Urzhar,Kazakhstan",
+      "addressEN": "Urzhar, Kazakhstan",
+      "claude": {
+        "placenameAR": "مطار أورزهار، أورزهار، كازاخستان",
+        "addressAR": "أورزهار، كازاخستان",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار أورزار، أورزار، كازاخستان",
+        "addressAR": "أورزار، كازاخستان",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 158,
+      "placeId": "Drv_1770204304552_t28ls68",
+      "type": "airport",
+      "lat": 17.931944,
+      "lng": -76.788462,
+      "placenameEN": "Norman Manley International Airport,Kingston,Jamaica",
+      "addressEN": "Port Royal, Kingston, Jamaica",
+      "claude": {
+        "placenameAR": "مطار نورمان مانلي الدولي، كينجستون، جامايكا",
+        "addressAR": "بورت رويال، كينجستون، جامايكا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار نورمان مانلي الدولي، كينغستون، جامايكا",
+        "addressAR": "بورت رويال، كينغستون، جامايكا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 159,
+      "placeId": "Drv_1770204307067_7hzfn5t",
+      "type": "airport",
+      "lat": 22.641422,
+      "lng": 113.817013,
+      "placenameEN": "Shenzhen Bao'an International Airport,Shenzhen,China",
+      "addressEN": "Baoan, Shenzhen, Guangdong Province, China",
+      "claude": {
+        "placenameAR": "مطار شنجن باوآن الدولي، شنجن، الصين",
+        "addressAR": "باوآن، شنجن، مقاطعة قوانغدونغ، الصين",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار شينزين باوان الدولي، شينزين، الصين",
+        "addressAR": "باوان، شينزين، مقاطعة قوانغدونغ، الصين",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 160,
+      "placeId": "Drv_1770204304553_ph9xye2",
+      "type": "airport",
+      "lat": 30.775662,
+      "lng": 114.219045,
+      "placenameEN": "Wuhan Tianhe International Airport,Wuhan,China",
+      "addressEN": "Huangpi District, Wuhan, Hubei, China",
+      "claude": {
+        "placenameAR": "مطار ووهان تيانهي الدولي، ووهان، الصين",
+        "addressAR": "منطقة هوانغبي، ووهان، هوبي، الصين",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار ووهان تيانهي الدولي، ووهان، الصين",
+        "addressAR": "حي هوانغبي، ووهان، مقاطعة هوبي، الصين",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 161,
+      "placeId": "Drv_1770204344630_qiviru3",
+      "type": "airport",
+      "lat": -21.500793,
+      "lng": -50.169676,
+      "placenameEN": "Penapolis,Penapolis,Brazil",
+      "addressEN": "R. Ana Maria Oliva - Jardim do Lago V, Penápolis - State of São Paulo, Brazil",
+      "claude": {
+        "placenameAR": "بينابوليس، بينابوليس، البرازيل",
+        "addressAR": "ر. آنا ماريا أوليفا - جاردم دو لاجو في، بينابوليس - ولاية ساو باولو، البرازيل",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "بينابوليس، بينابوليس، البرازيل",
+        "addressAR": "R. آنا ماريا أوليفا - جارديم دو لاغو الخامس، بينابوليس - ولاية ساو باولو، البرازيل",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 162,
+      "placeId": "Drv_1770204333300_uecxfvq",
+      "type": "airport",
+      "lat": 33.126418,
+      "lng": -117.278768,
+      "placenameEN": "McClellan-Palomar Airport,Carlsbad,United States",
+      "addressEN": "Palomar Airport Road, Carlsbad, CA, United States",
+      "claude": {
+        "placenameAR": "مطار ماكليلان-بالومار، كارلسباد، الولايات المتحدة",
+        "addressAR": "طريق مطار بالومار، كارلسباد، كاليفورنيا، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار ماكليلان-بالومار، كارلسباد، الولايات المتحدة",
+        "addressAR": "طريق مطار بالومار، كارلسباد، كاليفورنيا، الولايات المتحدة الأمريكية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 163,
+      "placeId": "Drv_1770204329518_gql565o",
+      "type": "airport",
+      "lat": 62.114829,
+      "lng": -136.18508,
+      "placenameEN": "Carmacks,Carmacks,Canada",
+      "addressEN": "Klondike Highway, Carmacks, YT, Canada",
+      "claude": {
+        "placenameAR": "كارماكس، كارماكس، كندا",
+        "addressAR": "طريق سريع كلوندايك، كارماكس، YT، كندا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "كارماكس، كارماكس، كندا",
+        "addressAR": "طريق كلوندايك السريع، كارماكس، يوكون، كندا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 164,
+      "placeId": "Drv_1770204337031_jlit4dn",
+      "type": "airport",
+      "lat": 32.860047,
+      "lng": -114.402832,
+      "placenameEN": "Laguna Army Air Field,Yuma,United States",
+      "addressEN": "Yuma, AZ, United States",
+      "claude": {
+        "placenameAR": "لاجونا آرمي إير فيلد، يوما، الولايات المتحدة",
+        "addressAR": "يوما، أريزونا، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار لاغونا العسكري، يوما، الولايات المتحدة",
+        "addressAR": "يوما، أريزونا، الولايات المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 165,
+      "placeId": "Drv_1770204304552_9qj5dxt",
+      "type": "airport",
+      "lat": -1.316094,
+      "lng": 36.924398,
+      "placenameEN": "Jomo Kenyatta International Airport,Nairobi,Kenya",
+      "addressEN": "Embakasi, Nairobi, Kenya",
+      "claude": {
+        "placenameAR": "مطار جومو كينياتا الدولي، نيروبي، كينيا",
+        "addressAR": "إمباكاسي، نيروبي، كينيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار جومو كينياتا الدولي، نيروبي، كينيا",
+        "addressAR": "إمباكاسي، نيروبي، كينيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 166,
+      "placeId": "Drv_1770204333301_7cz6ilt",
+      "type": "airport",
+      "lat": -11.900255,
+      "lng": 33.583468,
+      "placenameEN": "Mzimba,Mzimba,Malawi",
+      "addressEN": "Mzimba, Malawi",
+      "claude": {
+        "placenameAR": "مزيمبا، مزيمبا، ملاوي",
+        "addressAR": "مزيمبا، ملاوي",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مزيمبا، مزيمبا، ملاوي",
+        "addressAR": "مزيمبا، ملاوي",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 167,
+      "placeId": "Drv_1770204330784_w2xtrvm",
+      "type": "airport",
+      "lat": 20.638083,
+      "lng": -88.444969,
+      "placenameEN": "Chichen Itza Airport,Chichen Itza,Mexico",
+      "addressEN": "Chichén Itzá, Yucatan, Mexico",
+      "claude": {
+        "placenameAR": "مطار تشيتشن إيتزا، تشيتشن إيتزا، المكسيك",
+        "addressAR": "تشيتشن إيتزا، يوكاتان، المكسيك",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار تشيتشن إيتزا، تشيتشن إيتزا، المكسيك",
+        "addressAR": "تشيتشن إيتزا، يوكاتان، المكسيك",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 168,
+      "placeId": "Drv_1770204327012_pp2tqr2",
+      "type": "airport",
+      "lat": 41.906041,
+      "lng": -83.905209,
+      "placenameEN": "Betz,Blissfield,United States",
+      "addressEN": "South Blissfield Highway, Blissfield, MI, United States",
+      "claude": {
+        "placenameAR": "بيتز، بليسفيلد، الولايات المتحدة",
+        "addressAR": "طريق سريع ساوث بليسفيلد، بليسفيلد، MI، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "بيتز، بليسفيلد، الولايات المتحدة",
+        "addressAR": "طريق ساوث بليسفيلد السريع، بليسفيلد، ميشيغان، الولايات المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 169,
+      "placeId": "Drv_1770204332040_vcopgb6",
+      "type": "airport",
+      "lat": 33.266664,
+      "lng": -93.233037,
+      "placenameEN": "Magnolia Municipal Airport,Magnolia,United States",
+      "addressEN": "Airport 980, Magnolia, AR, United States",
+      "claude": {
+        "placenameAR": "مطار ماغنوليا البلدي، ماغنوليا، الولايات المتحدة",
+        "addressAR": "طريق المطار 980، ماغنوليا، آر، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار ماغنوليا المحلي، ماغنوليا، الولايات المتحدة",
+        "addressAR": "مطار 980، ماغنوليا، أركنساس، الولايات المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 170,
+      "placeId": "Drv_1770204337030_ft2lgj2",
+      "type": "airport",
+      "lat": 47.605609,
+      "lng": 2.493031,
+      "placenameEN": "Aubigny-Sur-Nere,Aubigny-Sur-Nere,France",
+      "addressEN": "Aubigny-sur-Nère, France",
+      "claude": {
+        "placenameAR": "أوبينيي سور نير، أوبينيي سور نير، فرنسا",
+        "addressAR": "أوبينيي سور نير، فرنسا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "أوبيني-سور-نير، أوبيني-سور-نير، فرنسا",
+        "addressAR": "أوبيني-سور-نير، فرنسا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 171,
+      "placeId": "Drv_1770204329518_pjxgjyd",
+      "type": "airport",
+      "lat": 38.286344,
+      "lng": -83.229503,
+      "placenameEN": "Olive Hill-Seller'S,Olive Hill,United States",
+      "addressEN": "Railroad St, Olive Hill, KY, United States",
+      "claude": {
+        "placenameAR": "أوليف هيل-سيلرز، أوليف هيل، الولايات المتحدة",
+        "addressAR": "شارع رايلرود، أوليف هيل، كنتاكي، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "أوليف هيل-سيلرز، أوليف هيل، الولايات المتحدة",
+        "addressAR": "شارع ريلرواد، أوليف هيل، كنتاكي، الولايات المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 172,
+      "placeId": "Drv_1770204345884_rafw076",
+      "type": "airport",
+      "lat": 64.440281,
+      "lng": 40.416207,
+      "placenameEN": "Vaskovo Airport,Arkhangelsk,Russian Federation",
+      "addressEN": "Vas'kovo, Arkhangelsk Oblast, Russian Federation",
+      "claude": {
+        "placenameAR": "مطار فاسكوفو، أرخانجيلسك، الاتحاد الروسي",
+        "addressAR": "فاسكوفو، أوبلاست أرخانجيلسك، الاتحاد الروسي",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار فاسكوفو، أرخانجيلسك، الاتحاد الروسي",
+        "addressAR": "فاسكوفو، مقاطعة أرخانجيلسك، الاتحاد الروسي",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 173,
+      "placeId": "Drv_1770204344629_qo0aci9",
+      "type": "airport",
+      "lat": 12.175279,
+      "lng": -83.059504,
+      "placenameEN": "Corn Island Airport,Corn Island,Nicaragua",
+      "addressEN": "Corn Island, Nicaragua",
+      "claude": {
+        "placenameAR": "مطار كورن آيلاند، كورن آيلاند، نيكاراغوا",
+        "addressAR": "كورن آيلاند، نيكاراغوا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار كورن آيلاند، كورن آيلاند، نيكاراغوا",
+        "addressAR": "جزيرة كورن، نيكاراغوا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 174,
+      "placeId": "Drv_1770204308339_aqci8tq",
+      "type": "airport",
+      "lat": 27.915705,
+      "lng": 120.847289,
+      "placenameEN": "Wenzhou Longwan International Airport,Wenzhou,China",
+      "addressEN": "Airport Boulevard, Longwan District, Wenzhou, Zhejiang, China",
+      "claude": {
+        "placenameAR": "مطار ونتشو لونجوان الدولي، ونتشو، الصين",
+        "addressAR": "طريق المطار، منطقة لونجوان، ونتشو، تشجيانج، الصين",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار ونتشو لونغوان الدولي، ونتشو، الصين",
+        "addressAR": "شارع المطار، منطقة لونغوان، ونتشو، تشجيانغ، الصين",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 175,
+      "placeId": "Drv_1770204345885_n04pclx",
+      "type": "airport",
+      "lat": -17.522543,
+      "lng": -39.669816,
+      "placenameEN": "Teixeira de Freitas Airport,Teixeira de Freitas,Brazil",
+      "addressEN": "R. Santo Antônio - Rural, Teixeira de Freitas - State of Bahia, Brazil",
+      "claude": {
+        "placenameAR": "مطار تيكسيرا دي فريتاس، تيكسيرا دي فريتاس، البرازيل",
+        "addressAR": "شارع سانتو أنطونيو - ريورال، تيكسيرا دي فريتاس - ولاية باهيا، البرازيل",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار تيكسيرا دي فريتاس، تيكسيرا دي فريتاس، البرازيل",
+        "addressAR": "ر. سانتو أنطونيو - منطقة ريفية، تيكسيرا دي فريتاس - ولاية باهيا، البرازيل",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 176,
+      "placeId": "Drv_1770204347144_gm6wy83",
+      "type": "airport",
+      "lat": -19.782672,
+      "lng": 120.672117,
+      "placenameEN": "Wallal Downs Airport,Wallal Downs,Australia",
+      "addressEN": "Eighty Mile Beach WA, Australia",
+      "claude": {
+        "placenameAR": "مطار والال داونز، والال داونز، أستراليا",
+        "addressAR": "شاطئ إيتي مايل دبليو إيه، أستراليا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار والال داونز، والال داونز، أستراليا",
+        "addressAR": "شاطئ إيتين مايل، ولاية أستراليا الغربية، أستراليا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 177,
+      "placeId": "Drv_1770204339573_g4me5ok",
+      "type": "airport",
+      "lat": 37.241255,
+      "lng": -76.716938,
+      "placenameEN": "Williamsburg-Jamestown,Williamsburg,United States",
+      "addressEN": "Jamestown Road, Williamsburg, VA, United States",
+      "claude": {
+        "placenameAR": "ويليامزبرج-جيمستاون، ويليامزبرج، الولايات المتحدة",
+        "addressAR": "طريق جيمستاون، ويليامزبرج، VA، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "ويليامزبرغ-جيمستاون، ويليامزبرغ، الولايات المتحدة",
+        "addressAR": "طريق جيمستاون، ويليامزبرغ، فيرجينيا، الولايات المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 178,
+      "placeId": "Drv_1770204338302_3in3s15",
+      "type": "airport",
+      "lat": 46.813727,
+      "lng": 7.604452,
+      "placenameEN": "Thun,Thun,Switzerland",
+      "addressEN": "Freienhofgasse, Thun, Switzerland",
+      "claude": {
+        "placenameAR": "ثون، ثون، سويسرا",
+        "addressAR": "شارع فرايينهوفغاسه، ثون، سويسرا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "تون، تون، سويسرا",
+        "addressAR": "شارع فراينهوفغاسي، ثون، سويسرا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 179,
+      "placeId": "Drv_1770204307067_poh7w5y",
+      "type": "airport",
+      "lat": 13.476544,
+      "lng": 2.177157,
+      "placenameEN": "Niamey Airport,Niamey,Niger",
+      "addressEN": "Niamey, Niger",
+      "claude": {
+        "placenameAR": "مطار نيامي، نيامي، النيجر",
+        "addressAR": "نيامي، النيجر",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار نيامي، نيامي، النيجر",
+        "addressAR": "نيامي، النيجر",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 180,
+      "placeId": "Drv_1770204343380_h65n8q7",
+      "type": "airport",
+      "lat": 41.44636,
+      "lng": -97.345514,
+      "placenameEN": "Columbus Airport,Columbus,United States",
+      "addressEN": "West Britt David Road, Columbus, GA, United States",
+      "claude": {
+        "placenameAR": "مطار كولومبوس، كولومبوس، الولايات المتحدة",
+        "addressAR": "طريق ويست بريت ديفيد، كولومبوس، جورجيا، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار كولومبوس، كولومبوس، الولايات المتحدة",
+        "addressAR": "شارع ويست بريت ديفيد، كولومبوس، جورجيا، الولايات المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 181,
+      "placeId": "Drv_1770204345884_zcb6dfb",
+      "type": "airport",
+      "lat": -15.683239,
+      "lng": 34.999998,
+      "placenameEN": "MVUU Camp,Blantyre,Malawi",
+      "addressEN": "Malawi",
+      "claude": {
+        "placenameAR": "معسكر إم في يو يو، بلانتاير، ملاوي",
+        "addressAR": "ملاوي",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مخيم MVUU، بلانتاير، ملاوي",
+        "addressAR": "ملاوي",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 182,
+      "placeId": "Drv_1770204343381_2qvc3bv",
+      "type": "airport",
+      "lat": 33.58354,
+      "lng": -86.283217,
+      "placenameEN": "St. Clair County Airport,Pell City,United States",
+      "addressEN": "Airport Road, Pell City, AL, United States",
+      "claude": {
+        "placenameAR": "مطار سانت كلير كاونتي، بيل سيتي، الولايات المتحدة",
+        "addressAR": "طريق المطار، بيل سيتي، AL، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار مقاطعة سانت كلير، بيل سيتي، الولايات المتحدة",
+        "addressAR": "طريق المطار، بيل سيتي، ألاباما، الولايات المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 183,
+      "placeId": "Drv_1770204329518_4zuvxpp",
+      "type": "airport",
+      "lat": 44.379964,
+      "lng": -75.418386,
+      "placenameEN": "Hendricks,Gouverneur,United States",
+      "addressEN": "Pine Street, Abilene, TX, United States",
+      "claude": {
+        "placenameAR": "هندريكس، غوفيرنور، الولايات المتحدة",
+        "addressAR": "شارع پاين، أبيلين، تكساس، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "هندريكس، غوفرنور، الولايات المتحدة",
+        "addressAR": "شارع باين، أبيلين، تكساس، الولايات المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 184,
+      "placeId": "Drv_1770204347144_vvb8z0w",
+      "type": "airport",
+      "lat": 13.953797,
+      "lng": 109.038682,
+      "placenameEN": "Phu Cat Airport,Qui Nhon,Viet Nam",
+      "addressEN": "Phu Cat, Gia Lai, Viet Nam",
+      "claude": {
+        "placenameAR": "مطار فو كات، كوي نهون، فيتنام",
+        "addressAR": "فو كات، جيا لاي، فيتنام",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار فو كات، كوي نهون، فيتنام",
+        "addressAR": "فو كات، جيا لاي، فيتنام",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 185,
+      "placeId": "Drv_1770204344630_ar4mb8r",
+      "type": "airport",
+      "lat": -44.300312,
+      "lng": 171.221362,
+      "placenameEN": "Timaru Airport,Timaru,New Zealand",
+      "addressEN": "Falvey Road, Timaru, New Zealand",
+      "claude": {
+        "placenameAR": "مطار تيمارو، تيمارو، نيوزيلندا",
+        "addressAR": "طريق فالفي، تيمارو، نيوزيلندا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار تيمارو، تيمارو، نيوزيلندا",
+        "addressAR": "شارع فالفي، تيمارو، نيوزيلندا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 186,
+      "placeId": "Drv_1770204348222_7jncee0",
+      "type": "airport",
+      "lat": 56.400011,
+      "lng": -3.466701,
+      "placenameEN": "Perth Railway Station,Perth,United Kingdom",
+      "addressEN": "South Methven Street, Perth, United Kingdom",
+      "claude": {
+        "placenameAR": "محطة بيرث للسكك الحديدية، بيرث، الولايات المتحدة",
+        "addressAR": "شارع ساوث ميثفن، بيرث، المملكة المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "محطة قطار بيرث، بيرث، المملكة المتحدة",
+        "addressAR": "شارع ساوث ميثفين، بيرث، المملكة المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 187,
+      "placeId": "Drv_1770204337031_yq5e4rr",
+      "type": "airport",
+      "lat": -1.670358,
+      "lng": 29.236711,
+      "placenameEN": "Goma Airport,Goma,The Democratic Republic of The Congo",
+      "addressEN": "virunga, Goma, Democratic Republic of the Congo",
+      "claude": {
+        "placenameAR": "مطار غوما، غوما، جمهورية الكونغو الديمقراطية",
+        "addressAR": "فيرونغا، غوما، جمهورية الكونغو الديمقراطية",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار غوما، غوما، جمهورية الكونغو الديمقراطية",
+        "addressAR": "فيرونغا، غوما، جمهورية الكونغو الديمقراطية",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 188,
+      "placeId": "Drv_1770204333300_brsww9v",
+      "type": "airport",
+      "lat": 51.200009,
+      "lng": -101.445431,
+      "placenameEN": "Roblin,Roblin,Canada",
+      "addressEN": "Roblin, MB, Canada",
+      "claude": {
+        "placenameAR": "روبلين، روبلين، كندا",
+        "addressAR": "روبلين، إم بي، كندا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "روبلين، روبلين، كندا",
+        "addressAR": "روبلين، مانيتوبا، كندا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 189,
+      "placeId": "Drv_1770204328272_bppxz4q",
+      "type": "airport",
+      "lat": 33.324594,
+      "lng": -83.916562,
+      "placenameEN": "Seven Lakes Airport,Jackson,United States",
+      "addressEN": "Jackson, GA, United States",
+      "claude": {
+        "placenameAR": "مطار سيفن ليكس، جاكسون، الولايات المتحدة",
+        "addressAR": "جاكسون، جورجيا، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار سيفن ليكس، جاكسون، الولايات المتحدة",
+        "addressAR": "جاكسون، جورجيا، الولايات المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 190,
+      "placeId": "Drv_1770204343380_pgwewpr",
+      "type": "airport",
+      "lat": 15.016838,
+      "lng": 120.583428,
+      "placenameEN": "Basa Ab,Floridablanca,Philippines",
+      "addressEN": "Floridablanca, Pampanga, Philippines",
+      "claude": {
+        "placenameAR": "باسا اب، فلوريدابلانكا، الفلبين",
+        "addressAR": "فلوريدابلانكا، بامبانغا، الفلبين",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "باسا أب، فلوريدابلانكا، الفلبين",
+        "addressAR": "فلوريدابلانكا، بامبانغا، الفلبين",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 191,
+      "placeId": "Drv_1770204333301_v5pqs0z",
+      "type": "airport",
+      "lat": -17.647658,
+      "lng": 27.315043,
+      "placenameEN": "Binga,Binga,Zimbabwe",
+      "addressEN": "Unnamed Road, Binga, Zimbabwe",
+      "claude": {
+        "placenameAR": "بينجا، بينجا، زيمبابوي",
+        "addressAR": "طريق بدون اسم، بينجا، زيمبابوي",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "بينغا، بينغا، زيمبابوي",
+        "addressAR": "طريق غير مسمى، بينغا، زيمبابوي",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 192,
+      "placeId": "Drv_1770204343380_ubrk77w",
+      "type": "airport",
+      "lat": 32.959007,
+      "lng": -111.514722,
+      "placenameEN": "Coolidge Municipal,Coolidge,United States",
+      "addressEN": "South Hangar Drive, Coolidge, AZ, United States",
+      "claude": {
+        "placenameAR": "كوليدج البلدية، كوليدج، الولايات المتحدة",
+        "addressAR": "شارع ساوث هانجار، كوليدج، أريزونا، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "بلدية كوليدج، كوليدج، الولايات المتحدة",
+        "addressAR": "شارع ساوث هانغار، كوليدج، أريزونا، الولايات المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 193,
+      "placeId": "Drv_1770204335786_wgtmvw4",
+      "type": "airport",
+      "lat": -30.731817,
+      "lng": 25.066,
+      "placenameEN": "Colesberg,Colesberg,South Africa",
+      "addressEN": "Golf Road, Colesberg, South Africa",
+      "claude": {
+        "placenameAR": "كولسبرج، كولسبرج، جنوب أفريقيا",
+        "addressAR": "طريق جولف، كولسبرج، جنوب أفريقيا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "كولسبيرغ، كولسبيرغ، جنوب أفريقيا",
+        "addressAR": "طريق الجولف، كولسبيرغ، جنوب أفريقيا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 194,
+      "placeId": "Drv_1770204339573_elsrl1c",
+      "type": "airport",
+      "lat": 43.131597,
+      "lng": -74.44422,
+      "placenameEN": "Fulton Co,Johnstown,United States",
+      "addressEN": "West Main Street, Johnstown, NY, United States",
+      "claude": {
+        "placenameAR": "فولتون كو، جونستاون، الولايات المتحدة",
+        "addressAR": "شارع ويست مين، جونستاون، نيويورك، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مقاطعة فولتون، جونستاون، الولايات المتحدة",
+        "addressAR": "شارع ويست مين، جونستاون، نيويورك، الولايات المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 195,
+      "placeId": "Drv_1770204329518_xbs4jwn",
+      "type": "airport",
+      "lat": 30.559196,
+      "lng": 47.679822,
+      "placenameEN": "Basra International Airport,Basra,Iraq",
+      "addressEN": "Basra, Iraq",
+      "claude": {
+        "placenameAR": "مطار البصرة الدولي، البصرة، العراق",
+        "addressAR": "البصرة، العراق",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار البصرة الدولي، البصرة، العراق",
+        "addressAR": "البصرة، العراق",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 196,
+      "placeId": "Drv_1770204329518_z6jb3ls",
+      "type": "airport",
+      "lat": 40.037848,
+      "lng": -122.212152,
+      "placenameEN": "Corning Municipal,Corning,United States",
+      "addressEN": "W 9th St, Corning, AR, United States",
+      "claude": {
+        "placenameAR": "كورنينج بيدية، كورنينج، الولايات المتحدة",
+        "addressAR": "شارع دبليو 9، كورنينج، آر، الولايات المتحدة",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "بلدية كورنينغ، كورنينغ، الولايات المتحدة",
+        "addressAR": "شارع W 9th، كورنينغ، أركنساس، الولايات المتحدة",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 197,
+      "placeId": "Drv_1770204304552_wy6lxgi",
+      "type": "airport",
+      "lat": 15.384456,
+      "lng": 73.839923,
+      "placenameEN": "Dabolim Airport,Goa,India",
+      "addressEN": "Airport Road, Dabolim, Goa, India",
+      "claude": {
+        "placenameAR": "مطار دابولिم، غوا، الهند",
+        "addressAR": "طريق المطار، دابوليم، غوا، الهند",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار دابوليم، غوا، الهند",
+        "addressAR": "طريق المطار، دابوليم، غوا، الهند",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 198,
+      "placeId": "Drv_1770204347144_lnaqp6r",
+      "type": "airport",
+      "lat": 48.7716,
+      "lng": 2.189705,
+      "placenameEN": "Villa Coublay Airport,Villa Coublay,France",
+      "addressEN": "Avenue Morane Saulnier, Vélizy-Villacoublay, France",
+      "claude": {
+        "placenameAR": "فيلا كوبلاي إيربورت، فيلا كوبلاي، فرنسا",
+        "addressAR": "جادة موران سولنيير، فيليزي-فيلاكوبلاي، فرنسا",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار فيلا كوبلاي، فيلا كوبلاي، فرنسا",
+        "addressAR": "شارع موران سولنييه، فيليزي-فيلاكوبلاي، فرنسا",
+        "status": "ok"
+      }
+    },
+    {
+      "index": 199,
+      "placeId": "Drv_1770204334541_gsi98z5",
+      "type": "airport",
+      "lat": 18.83097,
+      "lng": -99.259905,
+      "placenameEN": "General Mariano Matamoros Airport,Cuernavaca,Mexico",
+      "addressEN": "General Mariano Matamoros, Durango, México",
+      "claude": {
+        "placenameAR": "مطار جنرال مارياينو ماتامورس، كويرنافاكا، المكسيك",
+        "addressAR": "جنرال مارياينو ماتامورس، دورانجو، المكسيك",
+        "status": "ok"
+      },
+      "deepl": {
+        "placenameAR": "مطار الجنرال ماريانو ماتاموروس، كويرنافاكا، المكسيك",
+        "addressAR": "الجنرال ماريانو ماتاموروس، دورانغو، المكسيك",
+        "status": "ok"
+      }
+    }
+  ]
+}

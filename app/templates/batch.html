@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Batch Translation Comparison</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:#f8fafc;color:#0f172a;font-size:14px;}
+
+.topbar{background:#fff;border-bottom:1px solid #e2e8f0;padding:14px 24px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;position:sticky;top:0;z-index:10;}
+.topbar h1{font-size:15px;font-weight:600;color:#0f172a;}
+.meta-pills{display:flex;gap:8px;flex-wrap:wrap;}
+.pill{font-size:11px;padding:3px 9px;border-radius:12px;font-weight:500;}
+.pill-blue{background:#eff6ff;color:#1d4ed8;border:1px solid #bfdbfe;}
+.pill-orange{background:#fff7ed;color:#c2410c;border:1px solid #fed7aa;}
+.pill-cyan{background:#ecfeff;color:#0e7490;border:1px solid #a5f3fc;}
+.pill-green{background:#f0fdf4;color:#166534;border:1px solid #bbf7d0;}
+.pill-red{background:#fef2f2;color:#dc2626;border:1px solid #fecaca;}
+
+.controls{padding:14px 24px;background:#fff;border-bottom:1px solid #e2e8f0;display:flex;gap:10px;flex-wrap:wrap;align-items:center;}
+.controls input[type=text]{padding:7px 12px;border:1px solid #e2e8f0;border-radius:7px;font-size:13px;width:260px;outline:none;color:#0f172a;}
+.controls input[type=text]:focus{border-color:#6366f1;}
+.controls select{padding:7px 10px;border:1px solid #e2e8f0;border-radius:7px;font-size:13px;outline:none;color:#0f172a;background:#fff;}
+.controls label{font-size:12px;color:#64748b;display:flex;align-items:center;gap:6px;cursor:pointer;}
+.count{margin-left:auto;font-size:12px;color:#64748b;}
+
+.table-wrap{overflow-x:auto;padding:0 24px 24px;}
+table{width:100%;border-collapse:collapse;margin-top:16px;font-size:13px;}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:0.05em;color:#475569;border-bottom:2px solid #e2e8f0;white-space:nowrap;position:sticky;top:0;}
+td{padding:10px 12px;border-bottom:1px solid #f1f5f9;vertical-align:top;line-height:1.5;}
+tr:hover td{background:#fafafa;}
+
+.en-val{color:#0f172a;font-weight:500;}
+.ar-val{direction:rtl;text-align:right;font-family:'Segoe UI',Tahoma,sans-serif;color:#1e293b;font-size:13px;}
+.ar-val.error-val{direction:ltr;text-align:left;color:#dc2626;font-size:11px;font-style:italic;}
+.badge-ok{display:inline-block;width:7px;height:7px;border-radius:50%;background:#22c55e;margin-right:4px;}
+.badge-err{display:inline-block;width:7px;height:7px;border-radius:50%;background:#ef4444;margin-right:4px;}
+
+.col-idx{width:44px;color:#94a3b8;text-align:center;}
+.col-en{min-width:200px;max-width:260px;}
+.col-ar{min-width:200px;max-width:260px;}
+.col-addr{min-width:220px;max-width:280px;}
+.section-head{background:#f8fafc;font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:0.06em;padding:8px 12px;color:#64748b;border-bottom:1px solid #e2e8f0;}
+
+.diff-highlight{background:#fefce8;}
+.loading{text-align:center;padding:60px;color:#64748b;font-size:15px;}
+.error-box{margin:24px;padding:16px;background:#fef2f2;border:1px solid #fecaca;border-radius:8px;color:#dc2626;}
+
+.legend{display:flex;gap:16px;align-items:center;font-size:11px;color:#64748b;margin-left:auto;}
+.legend span{display:flex;align-items:center;gap:4px;}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <h1>Batch Translation Comparison</h1>
+  <div class="meta-pills" id="metaPills">
+    <span class="pill pill-blue">Loading...</span>
+  </div>
+  <div class="legend">
+    <span><i class="badge-ok"></i>OK</span>
+    <span><i class="badge-err"></i>Error</span>
+    <span style="background:#fefce8;padding:2px 6px;border-radius:3px;border:1px solid #fde68a;">Mismatch</span>
+  </div>
+</div>
+
+<div class="controls">
+  <input type="text" id="searchInput" placeholder="Search by name, address, placeId..."/>
+  <select id="statusFilter">
+    <option value="all">All records</option>
+    <option value="ok">Both OK</option>
+    <option value="error">Has errors</option>
+    <option value="diff">Name differs</option>
+  </select>
+  <label>
+    <input type="checkbox" id="showAddr" checked/>
+    Show address rows
+  </label>
+  <span class="count" id="countLabel"></span>
+</div>
+
+<div class="table-wrap">
+  <div class="loading" id="loadingMsg">Loading results...</div>
+  <div class="error-box" id="errorBox" style="display:none;"></div>
+  <table id="mainTable" style="display:none;">
+    <thead>
+      <tr>
+        <th class="col-idx">#</th>
+        <th class="col-en">English name / Address</th>
+        <th class="col-ar">Claude Arabic</th>
+        <th class="col-ar">DeepL Arabic</th>
+        <th style="width:80px;">Status</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+</div>
+
+<script>
+let allRecords = [];
+let filtered = [];
+
+function isError(val){ return val && val.startsWith('ERROR:'); }
+
+function nameDiffers(r){
+  const c = r.claude.placenameAR, d = r.deepl.placenameAR;
+  return c && d && !isError(c) && !isError(d) && c.trim() !== d.trim();
+}
+
+function buildRow(r, showAddr){
+  const diff = nameDiffers(r);
+  const ok_c = r.claude.status === 'ok';
+  const ok_d = r.deepl.status === 'ok';
+
+  let html = `<tr class="${diff ? 'diff-highlight' : ''}">
+    <td class="col-idx" rowspan="${showAddr ? 2 : 1}">${r.index + 1}</td>
+    <td class="col-en en-val">${esc(r.placenameEN)}</td>
+    <td class="col-ar">
+      <span class="${isError(r.claude.placenameAR) ? 'badge-err' : 'badge-ok'}"></span>
+      <span class="ar-val ${isError(r.claude.placenameAR) ? 'error-val' : ''}">${esc(r.claude.placenameAR)}</span>
+    </td>
+    <td class="col-ar">
+      <span class="${isError(r.deepl.placenameAR) ? 'badge-err' : 'badge-ok'}"></span>
+      <span class="ar-val ${isError(r.deepl.placenameAR) ? 'error-val' : ''}">${esc(r.deepl.placenameAR)}</span>
+    </td>
+    <td style="white-space:nowrap;">
+      <span class="${ok_c ? 'badge-ok' : 'badge-err'}"></span>C
+      <span class="${ok_d ? 'badge-ok' : 'badge-err'}" style="margin-left:6px;"></span>D
+      ${diff ? '<span style="margin-left:6px;font-size:10px;color:#92400e;background:#fef9c3;padding:1px 5px;border-radius:3px;">diff</span>' : ''}
+    </td>
+  </tr>`;
+
+  if(showAddr){
+    html += `<tr style="border-bottom:2px solid #e2e8f0;">
+      <td class="col-addr" style="color:#64748b;font-size:12px;">${esc(r.addressEN)}</td>
+      <td class="col-ar">
+        <span class="ar-val ${isError(r.claude.addressAR) ? 'error-val' : ''}" style="font-size:12px;">${esc(r.claude.addressAR)}</span>
+      </td>
+      <td class="col-ar">
+        <span class="ar-val ${isError(r.deepl.addressAR) ? 'error-val' : ''}" style="font-size:12px;">${esc(r.deepl.addressAR)}</span>
+      </td>
+      <td></td>
+    </tr>`;
+  }
+  return html;
+}
+
+function esc(s){
+  if(!s) return '<span style="color:#cbd5e1;">—</span>';
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+}
+
+function applyFilters(){
+  const q = document.getElementById('searchInput').value.toLowerCase();
+  const status = document.getElementById('statusFilter').value;
+  const showAddr = document.getElementById('showAddr').checked;
+
+  filtered = allRecords.filter(r => {
+    if(q){
+      const hay = [r.placenameEN, r.addressEN, r.placeId,
+                   r.claude.placenameAR, r.deepl.placenameAR].join(' ').toLowerCase();
+      if(!hay.includes(q)) return false;
+    }
+    if(status === 'ok')    return r.claude.status === 'ok' && r.deepl.status === 'ok';
+    if(status === 'error') return r.claude.status !== 'ok' || r.deepl.status !== 'ok';
+    if(status === 'diff')  return nameDiffers(r);
+    return true;
+  });
+
+  document.getElementById('countLabel').textContent =
+    `Showing ${filtered.length} of ${allRecords.length} records`;
+
+  document.getElementById('tableBody').innerHTML =
+    filtered.map(r => buildRow(r, showAddr)).join('');
+}
+
+async function load(){
+  try {
+    const res = await fetch('/api/batch-results');
+    if(!res.ok){ const e = await res.json(); throw new Error(e.error || res.status); }
+    const data = await res.json();
+    allRecords = data.records || [];
+
+    const m = data.meta || {};
+    document.getElementById('metaPills').innerHTML = `
+      <span class="pill pill-blue">${m.total || allRecords.length} records</span>
+      <span class="pill pill-orange">Generated ${m.generated || '—'}</span>
+      <span class="pill pill-cyan">${m.elapsed_s || '—'}s total</span>
+      <span class="pill pill-green">Claude ${m.ok_claude}/${m.total} ok</span>
+      <span class="pill pill-cyan">DeepL ${m.ok_deepl}/${m.total} ok</span>`;
+
+    document.getElementById('loadingMsg').style.display = 'none';
+    document.getElementById('mainTable').style.display = 'table';
+    applyFilters();
+  } catch(e){
+    document.getElementById('loadingMsg').style.display = 'none';
+    document.getElementById('errorBox').style.display = 'block';
+    document.getElementById('errorBox').textContent =
+      'Error: ' + e.message + ' — Run: python run_batch.py';
+  }
+}
+
+document.getElementById('searchInput').addEventListener('input', applyFilters);
+document.getElementById('statusFilter').addEventListener('change', applyFilters);
+document.getElementById('showAddr').addEventListener('change', applyFilters);
+
+load();
+</script>
+</body>
+</html>

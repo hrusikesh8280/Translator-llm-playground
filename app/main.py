@@ -3,9 +3,10 @@ from fastapi.responses import HTMLResponse
 from pydantic import BaseModel
 from pathlib import Path
 from app.translator import translate as do_translate
+from app.batch_view import router as batch_router  # ← import
 
-
-app = FastAPI(title="Location Translator")
+app = FastAPI(title="Location Translator")         # ← only ONE app
+app.include_router(batch_router)                   # ← register AFTER app is created
 
 
 class TranslateRequest(BaseModel):
